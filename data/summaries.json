@@ -140,8 +140,8 @@
     "fp": "7be964aff553"
   },
   "ProjectLeonidaL/leonida": {
-    "summary": "Leonida Legacy 是一个用 Rust 编写的兼容性层，旨在将 Xbox 版 GTA VI 通过静态重编译运行在 Windows PC 上。它提供加载器、运行时服务和 D3D12 着色器重编译后端。目前尚不可正常游玩，默认帧率仅 2 至 4 帧，阴影区域为黑色，需自备游戏文件。",
-    "fp": "ce6617bc160b"
+    "summary": "Leonida Legacy 是一个用 Rust 编写的兼容性层，让 GTA VI 的 Xbox Series 版在 Windows PC 上原生运行。它将游戏 x86-64 代码原样加载，提供运行时服务、Direct3D 12 后端和着色器静态重编译。目前尚不可完整游玩，帧率低且阴影缺失，适合拥有 Xbox 版 GTA VI 的 PC 玩家关注。",
+    "fp": "9f345dbdeefc"
   },
   "tristanbuckmaster/navier-stokes": {
     "summary": "该仓库收录了 Alpöge 与 Buckmaster 关于 Navier-Stokes 方程有限时间爆破的 79 页论文及其 Lean 4 形式化证明。形式化基于 Mathlib，约两千个文件，逐条对应论文中的定理与推论，适合流体数学或定理证明方向的读者参考。",
@@ -340,8 +340,8 @@
     "fp": "aeda06e01ff2"
   },
   "ohmyzsh/ohmyzsh": {
-    "summary": "Oh My Zsh 是一个社区驱动的 zsh 配置管理框架，省去手动编写 .zshrc 的麻烦。内置 300 多个可选插件（涵盖 git、docker、python 等）和 140 多个终端主题，并提供自动更新工具，适合想快速定制终端体验的 zsh 用户。",
-    "fp": "db185ef1500b"
+    "summary": "Oh My Zsh 是一个社区驱动的 zsh 配置管理框架，让用户集中管理终端插件和主题。内置数百个插件（如 git、docker、python、aws 等）和多种外观主题，支持自动更新，兼容 Linux、macOS、FreeBSD 及 WSL2。适合日常使用 zsh 并希望快速丰富终端体验的开发者。",
+    "fp": "80e6b6a04f0b"
   },
   "jackfrued/Python-100-Days": {
     "summary": "骆昊编写的 Python 系统入门教程，按 100 天节奏安排课程，涵盖语言基础、文件与数据处理、正则表达式、数据库等内容，并在 B 站提供配套视频。适合零基础或非专业背景的学习者逐步掌握 Python。",
@@ -584,8 +584,8 @@
     "fp": "2e5c5d6bf93f"
   },
   "erkamyaman/rust-anything": {
-    "summary": "rust-anything 逐步将应用改写为 Rust：先记录原始程序在各输入下的行为，每移植完一部分就用记录回放校验，确认输出一致后再继续。支持 TypeScript、Python、C、Go、Ruby、Java 的 CLI、HTTP 服务和库，可只迁瓶颈函数也可整体迁移，适合配合编码代理做渐进式改写。",
-    "fp": "f491b9f4c360"
+    "summary": "rust-anything 是一个 CLI 工具，用于将 TypeScript、Python、Go 等语言的应用逐步迁移到 Rust。它先录制原程序在给定输入下的输出，再逐项比对 Rust 版本是否行为",
+    "fp": "807355583c0e"
   },
   "Jakeschincariol/day-trader-skill": {
     "summary": "为 Claude 设计的 11 个日内交易技能包，覆盖图表扫描、新闻跟踪、入场出场判断和交易结果模拟。纯 Python 实现，读取 Yahoo Finance、SEC EDGAR 等免费公开数据，无需 API 密钥，默认模拟交易且订单须经人工确认。适合用 Claude 辅助日内交易的个人投资者。",
@@ -774,5 +774,797 @@
   "vinta/awesome-python": {
     "summary": "awesome-python 是一个 Python 工具目录，帮你回答\"用 Python 做 X 该选哪个库\"。内容按 AI、Web 开发、数据库、数据科学、DevOps、安全等数十个类别整理，配有可搜索筛选的官网，适合开发选型时查阅。",
     "fp": "b2c8c375b90b"
+  },
+  "Marvisak/VIctory": {
+    "summary": "VIctory 用 Rust 编写，目标是让 Xbox 版 GTA VI 在 Windows PC 上原生运行。它直接执行游戏 x86-64 代码，负责转换着色器和管线。目前可启动且菜单达 30 帧，但世界内仅约 1 帧每秒，尚不可玩，适合关注游戏移植的开发者。",
+    "fp": "8b125aec164b"
+  },
+  "trustno1-coder/VIctory-NVIDIA": {
+    "summary": "VIctory-NVIDIA 是用 Rust 编写的 Xbox Series 兼容层，专为 NVIDIA RTX 显卡调校，让 Series X 版游戏在 PC 上以 2560×1440 分辨率运行，支持 DLSS 超采样与帧生成。内置 F1 设置菜单和 F3 状态面板，适合拥有 RTX 显卡、想在 PC 上体验该 Xbox 游戏的玩家。",
+    "fp": "109139796108"
+  },
+  "Reukix/Reloc": {
+    "summary": "Reloc是一款运行于未越狱iPhone/iPad的外设级定位模拟工具，通过CoreAccessories在本机创建虚拟外设，以iAP2和NMEA协议注入GPS坐标，无需电脑、实体外设或代理即可单机完成定位。提供定格定位、轨迹模拟和虚拟摇杆，面向开发调试用途。项目已停止更新。",
+    "fp": "a1261bec1b33"
+  },
+  "ProjectLeonida/mandy": {
+    "summary": "Leonida 项目的延续，让 Windows PC 运行 Xbox Series 版 GTA VI。游戏代码以 x86-64 原生执行，主机系统软件被重新实现，着色器在本地翻译。目前可在开放世界游玩，帧率约为主机一半，需自备游戏文件，项目本身不含任何游戏内容。",
+    "fp": "8e8c8a8e8420"
+  },
+  "yetone/magpie": {
+    "summary": "magpie 是一个本地 LLM 网关，把 Claude、ChatGPT、Copilot、GLM、Kimi 等各 AI 订阅计划池化，让任意 agent 都能调用其中任一模型，某计划配额用尽时自动切换到下一个。适合同时使用多个 agent 或多个服务商的用户，支持 macOS、Windows 和 Linux。",
+    "fp": "105d13f95d06"
+  },
+  "DeadInternetStudios/100x-engineer-skill": {
+    "summary": "100x 是一个开源编码 agent 技能，兼容 Claude Code、Cursor、Codex 等工具。它解决 AI 生成代码\"差最后一步\"的问题：将任务拆成小块，逐块写入不变量、前后置条件等规则并做形式验证，再由第二个 AI 模型交叉审查，最终输出含截图与测试结果的报告。适合希望 AI 编码产出达到可上生产标准的开发者。",
+    "fp": "dd0e0cecc860"
+  },
+  "multica-ai/andrej-karpathy-skills": {
+    "summary": "这是一个 CLAUDE.md 指南文件，源自 Andrej Karpathy 对大模型编码常见缺陷的观察，用于规范 Claude Code 的行为。它包含先想再写、保持简洁、只做必要修改、目标驱动执行四条原则，旨在减少模型擅自假设和过度设计，适合用 Claude Code 写代码的开发者。",
+    "fp": "232e122b3472"
+  },
+  "D4Vinci/Scrapling": {
+    "summary": "Scrapling 是一个 Python 网页抓取框架，把 HTTP 请求、隐身浏览器、解析和并发爬虫整合在一起。支持 JavaScript 渲染、代理轮换、自动重试和暂停恢复，提供类似 Scrapy 的 Spider 接口，数据可导出为 JSON 或 CSV，也能通过 CLI 或 MCP 服务器供 AI 代理调用。",
+    "fp": "b209e680fd8a"
+  },
+  "Leaf82770/windows-mica-backdrop-customizer": {
+    "summary": "Windows Mica Backdrop Customizer 是免费开源的 Windows 11 桌面工具，为传统 Win32 应用添加 Mica、Acrylic 等背景效果，无需改源码或写命令。提供图形界面，支持按应用独立配置，适合想让旧应用更贴近 Windows 11 视觉风格的用户。",
+    "fp": "564404496c79"
+  },
+  "OpenMontageInc/OpenMontage": {
+    "summary": "OpenMontage 是开源的 agentic 视频生产系统，用 Claude、Copilot 等 AI 编程助手以自然语言描述需求，即可完成剧本、素材生成、剪辑到合成的全流程。内置 12 条管线、100 余款工具，也支持从参考视频生成制作方案，适合想用 AI 助手做视频的创作者。",
+    "fp": "9df6609ff155"
+  },
+  "quartzdev666/windows-pdf-editor": {
+    "summary": "Windows PDF Editor 是一款免费开源的桌面 PDF 编辑工具，支持合并、拆分、旋转、裁剪和拖拽重排 PDF 页面。它通过可视化界面操作，无需命令行，编辑全程在本地完成，不依赖在线服务，适合整理扫描件、合并报告等日常 PDF 管理的用户。",
+    "fp": "a3f73912a6ce"
+  },
+  "hollow-445/windows-keyboard-manager": {
+    "summary": "Windows Keyboard Manager 是一款免费开源的 Windows 键盘重映射工具，让你在不更换硬件、不写脚本的情况下自定义按键布局。它支持多层键盘布局、tap-hold 和 multi-tap 动作、修饰键组合等功能，适合开发者、作家和游戏玩家按自己的习惯调整按键行为。",
+    "fp": "610642513eb4"
+  },
+  "Quill400/windows-image-viewer": {
+    "summary": "这是一款免费开源的 Windows 桌面图片",
+    "fp": "49bc828a7e9c"
+  },
+  "riveran0226/windows-explorer-blur-mica": {
+    "summary": "Windows Explorer Blur & Mica 是一款免费开源工具，为 Windows 10 和 11 的文件资源管理器添加背景模糊、Acrylic 半透明及 Mica 材质效果。用户可按明暗主题分别调整颜色与透明度，无需命令行操作，适合想美化资源管理器界面的普通用户。",
+    "fp": "99fc8c9dea82"
+  },
+  "mist-8659/windows-mouse-keyboard-sharing-kvm": {
+    "summary": "一款免费开源的软件KVM工具，通过本地网络让一套键鼠控制Windows、macOS和Linux多台电脑，无需额外硬件。支持鼠标越界切换、剪贴板共享和图形化屏幕布局配置，适合同时操作多台电脑的开发者或IT人员。",
+    "fp": "62eeec57ba0e"
+  },
+  "Gathin23/cleanyourtv": {
+    "summary": "CleanYourTV 通过 Wi-Fi 利用 ADB 为 Android TV 和 Google TV 禁用厂商遥测、广告及预装应用，并替换为类似 Apple TV 风格的黑底启动器。无需 root 或线缆，不卸载任何应用，提供一键恢复。适合想简化电视主屏的用户。",
+    "fp": "4eece69e21e6"
+  },
+  "harry0703/MoneyPrinterTurbo": {
+    "summary": "MoneyPrinterTurbo 是一个 Python 编写的 AI 短视频生成工具，输入主题或关键词即可自动完成脚本、素材匹配、字幕、配音和配乐，合成高清短视频。提供 WebUI、API 和 CLI 多种使用方式，支持批量生成和多语言脚本，适合需要自动化产出短视频内容的人。",
+    "fp": "4debddf5a304"
+  },
+  "flint63-code/gitdesk-windows": {
+    "summary": "GitDesk 是一款面向 Windows 的免费开源 Git 图形客户端，以 C# 编写，让开发者无需命令行即可完成提交、分支管理、rebase、diff 对比等版本控制操作。它支持可视化提交图、SSH 认证、Git LFS，兼容 GitHub、GitLab、Gitea 等平台，适合 Git 新手和日常开发者使用。",
+    "fp": "024f9931c3e5"
+  },
+  "nocta1554/windows-video-downloader-gui": {
+    "summary": "这是一款基于 C++ 的免费开源 Windows 桌面应用，用图形界面替代命令行，让用户通过粘贴链接即可从 YouTube 及 yt-dlp 支持的上千个网站下载视频或提取音频，并可选择格式、管理下载队列和自定义设置。",
+    "fp": "a9d64143676d"
+  },
+  "Loris-593/notebook-fan-control-windows": {
+    "summary": "Notebook Fan Control 是免费开源的 Windows 笔记本风扇控制工具，通过图形界面自定义风扇转速、监控温度并配置散热方案，无需命令行。支持自动风扇调节和具体机型硬件配置，适合需要管理笔记本散热的用户。功能取决于硬件兼容性。",
+    "fp": "a8e080c779fd"
+  },
+  "sol1560/Captae": {
+    "summary": "Captae 是基于 Rust 的跨平台媒体下载与管理工具。粘贴链接即可下载多站点视频音频并自动入库，支持按字幕搜索、格式转换和本地语音转文字。附带浏览器扩展和 MCP 服务器，可让 AI 助手调用其功能，数据全部留在本地。",
+    "fp": "662290b3f57c"
+  },
+  "anomalyco/opencode": {
+    "summary": "OpenCode 是一个开源 AI 编程代理，以命令行工具形式运行，帮助开发者在终端中完成编码任务。它内置 build 和 plan 两个可切换代理，分别用于完整开发工作和只读代码分析，适合希望在终端环境中借助 AI 辅助写代码的开发者。",
+    "fp": "fe98024de8d0"
+  },
+  "Riven-639/windows-dwm-blur-glass-customizer": {
+    "summary": "这是一款面向 Windows 10 和 11 的免费开源桌面定制工具，通过图形界面为系统标题栏添加 Aero 玻璃、Acrylic、Mica 及自定义模糊效果，支持调节透明度、标题栏颜色和明暗模式，无需命令行，适合喜欢调整窗口外观的用户。",
+    "fp": "ebd8456ab254"
+  },
+  "521xueweihan/HelloGitHub": {
+    "summary": "HelloGitHub 是一个按月更新的开源项目推荐合集，每月 28 号发布月刊，收录 GitHub 上有趣且入门级的开源项目、开源书籍和实战项目，适合想接触开源但不知从何下手的开发者快速找到感兴趣的项目。",
+    "fp": "10e4f8d143fd"
+  },
+  "leaf7684/windows-modern-media-player": {
+    "summary": "一款面向 Windows 10/11 的免费开源媒体播放器，基于 VLC 引擎和 UWP 框架，以图形界面替代命令行操作。支持多种音视频格式、画中画、字幕、网络串流及 Chromecast 投屏，适合偏好 Windows 原生交互、不想单独配置 VLC 的用户。",
+    "fp": "df8b7484d842"
+  },
+  "Ash793318/windows-hardware-monitor": {
+    "summary": "Windows Hardware Monitor 是一款免费开源的 Windows 硬件监控桌面应用，通过图形界面实时查看 CPU、GPU、主板、内存及硬盘的温度、风扇转速、电压和利用率，无需命令行。支持 Intel、AMD、NVIDIA 硬件，也可作为 .NET 库用于自有应用开发，适合 PC 用户和 .NET 开发者。",
+    "fp": "80d1ab543b32"
+  },
+  "avelino/awesome-go": {
+    "summary": "Awesome Go 是一个按类别整理的 Go 框架、库和软件索引，涵盖数据库、网络、测试、机器学习等多个领域，帮助 Go 开发者快速找到对应场景下可用的开源项目，社区通过 Pull Request 持续维护更新。",
+    "fp": "fc5d2490e22f"
+  },
+  "Red2076-arch/waifu2x-image-upscaler-windows": {
+    "summary": "这是一款免费的开源 Windows 图像放大与降噪工具，基于 ncnn 神经网络和 Vulkan GPU 加速，无需安装 CUDA。支持 2x、4x 放大及可配置去噪，兼容 JPG、PNG、WebP 格式，可批量处理，适合放大动漫插画、压缩照片或数字图形。",
+    "fp": "28ef32152a89"
+  },
+  "kai415-debug/ffmpeg-video-audio-converter": {
+    "summary": "一款免费的 Windows 桌面工具，用图形界面替代 FFmpeg 命令行，完成视频和音频的格式转换与转码。支持批量处理、预设编码及自定义参数，基于 C++ 和 Qt5 开发，适合不想手动输入命令的用户，也能满足需要精细控制编码选项的需求。",
+    "fp": "7ff8ad18c470"
+  },
+  "asgeirtj/system_prompts_leaks": {
+    "summary": "system_prompts_leaks 收录了 ChatGPT、Claude、Gemini、Codex、Cursor、Grok 等 30 余款 AI 产品自 2025 年 5 月起的系统提示词，每日更新。适合研究各模型指令设计、对比不同产品提示策略的开发者和研究者。",
+    "fp": "af711fa861ae"
+  },
+  "rustdesk/rustdesk": {
+    "summary": "RustDesk 是一款用 Rust 编写的开源远程桌面应用，作为 TeamViewer 的自托管替代方案。它开箱即用，无需额外配置，支持 Windows、Linux、macOS 及移动端。用户可使用官方中继服务器，也可自行部署，从而完全掌控自己的数据。",
+    "fp": "9f204f5a20fc"
+  },
+  "Nebula4207/av1-video-encoder-gui": {
+    "summary": "一款免费的开源 Windows 桌面工具，通过图形界面调用 SVT-AV1、rav1e、aomenc 及 NVENC、Quick Sync 等编码器进行视频压缩与格式转换，无需命令行。支持分块并行编码、GPU 硬件加速和自动合并，适合有视频归档或转码需求的用户。",
+    "fp": "188d1513b6f3"
+  },
+  "Droid-Deck/DroidDeck": {
+    "summary": "DroidDeck 是一款将 SteamOS 体验移植到 Android 的开源应用，可在手机上运行 Steam 游戏模式和完整 Linux 桌面，并集成 GOG、Epic、Xbox 等游戏商店。项目无广告、无订阅、无遥测，无需 root，适合想在 Android 设备上玩 PC 游戏的玩家。",
+    "fp": "2b415aadb0ea"
+  },
+  "public-apis/public-apis": {
+    "summary": "public-apis 是由社区手动整理的免费公开 API 集合，收录了天气、金融、地理编码、航班等多领域的接口，供开发者在自己的产品中使用。项目长期由社区维护，适合需要集成外部数据源却不确定该找哪个 API 的开发者。",
+    "fp": "c9540494fb20"
+  },
+  "RoutineMiku/apkstart": {
+    "summary": "ApkStart 是一款 Windows 安卓应用运行器，双击 APK 即可自动安装并生成桌面图标，应用以独立窗口运行，无需打开模拟器界面。内置 QEMU 运行时，壳层零第三方依赖，空闲自动回收资源。适合想在 Windows 上直接安装和使用安卓应用的普通用户。",
+    "fp": "e987fc58952c"
+  },
+  "VoltAgent/awesome-design-md": {
+    "summary": "awesome-design-md 收集了 Claude、Vercel、Supabase 等真实网站的设计分析，整理为对应的 DESIGN.md 文件。这是 Google Stitch 提出的纯文本设计系统文档，放入项目后 AI 编码 agent 可据此产出风格一致的 UI。适合用 AI 写前端页面、想快速对齐某品牌视觉的开发者。",
+    "fp": "66d7f328c1a3"
+  },
+  "beautifulrem/tdl-next": {
+    "summary": "tdl-next 是用 Rust 写的 Telegram 媒体下载、上传和导出工具，提供 CLI 和全屏 TUI 两种界面。支持多数据中心并行传输、块级断点续传，可将媒体流式传给本地",
+    "fp": "863662987837"
+  },
+  "ahujasid/mcp-for-blender": {
+    "summary": "mcp-for-blender 是社区开发的 Blender 插件，通过 MCP 协议让 Claude、Cursor 等 LLM 客户端用自然语言操控 Blender 进行 3D 建模和场景创建。支持对象增删改、材质设置、Blender Python 代码执行及多角度渲染验证，适合想用 AI 辅助 3D 工作的用户。",
+    "fp": "dcc0a35d919e"
+  },
+  "ZiZc3/VI-Patch": {
+    "summary": "VI-Patch 是《GTA VI》PS5 版补丁集，用于解锁 60/120 帧、降低渲染分辨率、修复天气卡死等问题，另有超宽屏、第一人称、移除动态模糊等选项。需配合 PS Patch System 或 payload 加载，适配 01.002.001 及 01.002.002 版本。",
+    "fp": "ec177a5e4bfd"
+  },
+  "google-research/harness2": {
+    "summary": "Harness² 是 Google Research 的框架，用于在不改动模型权重时递归优化代理系统，让代理应对未见过的开放世界任务。它结合任务级和系统级两层递归，支持并行与顺序模式，兼容 OpenCode 及 Codex 执行器，适合需调优代理工作流的开发者。",
+    "fp": "0a9f0c54477f"
+  },
+  "donnemartin/system-design-primer": {
+    "summary": "这是一份系统设计入门资源合集，将网上的系统架构知识整理为结构化指南，帮助准备技术面试中的系统设计环节。涵盖负载均衡、CDN、一致性模式等主题，附面试题目及示例解答，并提供 Anki 闪卡辅助复习。",
+    "fp": "b5900e36cb52"
+  },
+  "ai-job-search-dev/ai-job-search": {
+    "summary": "基于Claude Code的AI求职框架，帮你评估岗位匹配、定制简历、写求职信和准备面试。fork后填入个人档案，几条命令走完全流程，简历和求职信用LaTeX排版。适合频繁投递、想减少重复劳动的求职者。",
+    "fp": "9a735cb80d53"
+  },
+  "chanke17/KuroCat": {
+    "summary": "KuroCat 是一款开源免费的轻量级桌面猫宠物，支持 macOS、Windows、Linux 和 UOS，Windows 版仅约 802 KB。它能捕获键盘鼠标输入（含游戏内硬件级读取），驱动 2.5D 猫咪动画，也可作为 OBS 透明叠加层，处理全在本地完成。",
+    "fp": "144d285e8628"
+  },
+  "eternity4719/HowToLiveBetter": {
+    "summary": "面向中国大陆读者的人生决策参考，含785条健康、理财、法律、婚育等建议，每条标注成本、收益与证据等级，来源限于期刊论文和官方文件。是备选单而非任务清单，适合生活决策前快速查证。",
+    "fp": "a38933b51f20"
+  },
+  "dazacode/vilauncher": {
+    "summary": "VILauncher 是 VIPortLive 团队用 Rust 编写的跨平台启动器，用于安装、更新和运行社区游戏项目，用户需自带游戏文件。它可管理任意 Rust 项目或预编译包，支持一键回滚、磁盘空间管理和社区帧率基准对比，适合使用 GTA 等游戏社区 Mod 的玩家。",
+    "fp": "524cb4a11c3c"
+  },
+  "oatraven/pro-tools-audio-x64": {
+    "summary": "Pro Tools 的 Windows 10/11 x64 便携工作区与配置包（v2.8.6），提供本地配置目录管理、无后台服务的离线运行，并预打包 Visual C++ 运行库，适合需要免安装快速部署的 Windows 桌面用户。",
+    "fp": "e94e75ff3155"
+  },
+  "AttilaHuff/roblox-executor-x64": {
+    "summary": "面向 Windows 10/11 64 位 Roblox 客户端的 Luau 脚本辅助工具，包含自动农场循环、任务与 Boss 路线、ESP 实体显示和传送点模块，支持 JSON 配置文件，兼容 Solara、Wave、Synapse Z 等执行器，适合需要自动化刷取与视觉辅助的玩家。",
+    "fp": "c02a5160851a"
+  },
+  "syscall879/nsp-box-emulator-x64": {
+    "summary": "NSP Box 是 Windows 10/11 x64 平台的独立桌面工具与便携工作区，预配置后解压即可运行，设置和缓存全部存在本地目录，无后台服务和遥测。支持高 DPI 多屏显示，内置 Visual C++ 运行时，适合偏好离线、轻量环境的用户。",
+    "fp": "f5239804b8d7"
+  },
+  "Nwflower/Reims-Go": {
+    "summary": "Reims-Go 是 Windows 上的 macOS 虚拟机桌面应用，基于 reims-vgpu，将 macOS 的 Metal 图形经 Vulkan 交给 Windows 独显执行。下载单个 exe 即可使用，装机命令自动键入，支持剪贴板、共享文件夹互通和中文输入法，适合在 x86 Windows 上需要图形加速 macOS 体验的用户。",
+    "fp": "50e9ccd78109"
+  },
+  "ifixai-ai/iFixAi": {
+    "summary": "iFixAi 是一个 AI Agent 独立审计工具，验证 Agent 是否按预期行事、有无越权或幻觉。它把 Agent 放入业务模拟环境，发送真实及越界请求，由另一家提供商的模型逐条评分，给出 A 到 F 等级。适合需要评估 AI Agent 安全性的团队。",
+    "fp": "91991c842cfd"
+  },
+  "HeyPuter/everything": {
+    "summary": "Everything Project 是一个 JavaScript 单体仓库，旨在从零重新构建并开源各类主流商业软件，覆盖办公、协作、创意、工程、财务等场景，提供 Excel、Photoshop、AutoCAD 等专有工具的免费开源替代。运行需 Node.js 22.12 及以上，适合想使用或参与开发这些开源替代工具的开发者。",
+    "fp": "2ddfe1fe10f8"
+  },
+  "chunkbuffer/gemma-3-local-ai-win64": {
+    "summary": "Gemma 3 在 Windows 上的独立本地推理工具，预装 CUDA 12.8 与 GGUF/FP8 运行时，无需额外配置 Python 环境。支持 8 至 24GB 显存显卡，一键启动浏览器 WebUI 及 OpenAI 兼容 API，适合想在本地跑 Gemma 3 的用户。",
+    "fp": "90a0d4578e9f"
+  },
+  "egretprairie62787/solana-bot-cli": {
+    "summary": "Solana Bot CLI 是 Windows 上的 Solana 自动化交易终端，提供低延迟 WebSocket 池监控、Jito MEV 捆绑提交、动态优先费用及可配置止盈止损规则，含模拟交易模式和本地 AES-256 加密密钥存储，适合在 Solana 上执行高频策略的 Windows 用户。",
+    "fp": "753d14c19113"
+  },
+  "douglas3554/uniswap-v4-mev-bot": {
+    "summary": "面向 Windows x64 的 Uniswap V4 MEV 交易终端，通过 WebSocket 实时监听池数据并向 Jito 提交 MEV 捆绑来执行自动化策略。支持动态费用调节、多级止盈止损、本地 AES-256 密钥加密及纸交易模式，适合在 Windows 上运行 DeFi 自动化交易的开发者。",
+    "fp": "287f7603ffc4"
+  },
+  "storytold/artcraft": {
+    "summary": "ArtCraft 是一个面向艺术家的交互式 AI 图像与视频创作工具，用 Rust 编写。它将提示词驱动的生图流程扩展为可在 2D 和 3D 场景中精确控制构图、角色姿态和镜头的可视化创作过程，内置 Midjourney、Sora、Grok 等多种模型，适合设计师和影视创作者。",
+    "fp": "84ba3d0eea09"
+  },
+  "unclebob/ub-mode": {
+    "summary": "ub-mode 是为 Claude、Cursor、Grok 等 AI 编码助手设计的技能文件，让助手按\"先跑通、再修正\"两阶段工作，遵循 TDD、架构边界、根因修复等工程原则，并配合变异测试与 UML 可视化工具验证质量，适合希望约束 AI 代码生成过程的开发者。",
+    "fp": "0a9f0c54477f"
+  },
+  "tantivyassembly/american-truck-simulator-companion-x64": {
+    "summary": "这是针对《美国卡车模拟器》v1.8.1 的 Windows 10/11 x64 便携式辅助工具，提供本地配置管理、高 DPI 多屏界面和无后台服务的离线运行环境。内置 Visual C++ 运行时，解压即用，适合希望便携管理游戏配置与预设的玩家。",
+    "fp": "e6a1345b42bf"
+  },
+  "stellarr-studio/kelvaroq": {
+    "summary": "Kelvaroq 是一个用 Rust 编写的实验性 Xbox Series X|S 兼容运行时，运行于 Windows x64，目标是在 PC 上以 4K 30fps 运行主机游戏。核心思路是将游戏内存直接放入 GPU 显存，减少 CPU 与显卡间的拷贝开销。目前已实现原生 DXR 光追，加载画面可锁定 30fps，适合关注主机游戏 PC 兼容的开发者。",
+    "fp": "5450f0a80dbf"
+  },
+  "ollama/ollama": {
+    "summary": "Ollama 是一个本地运行开源大模型的运行环境，支持 DeepSeek、Qwen、Gemma、GLM 等模型，底层基于 llama.cpp。它提供 CLI、REST API 及 Python 和 JavaScript 客户端，跨 macOS、Windows、Linux 和 Docker 可用，适合想在本地私有调用大模型并接入编码工具或应用的开发者。",
+    "fp": "61b01cc906b2"
+  },
+  "n8n-io/n8n": {
+    "summary": "n8n 是一个公平代码的工作流自动化平台，用于构建和部署 AI 代理及多步骤工作流。它结合可视化画布与 JavaScript、Python 自定义代码，支持接入 1500 多种集成，可自托管或部署在云端，适用于需要连接 AI 模型与现有系统的开发者。",
+    "fp": "d0755e77babd"
+  },
+  "wangzan101/Mika": {
+    "summary": "Mika 是 Android 手机上的端侧 AI 智能体，通过识别屏幕并模拟点击和输入来操作任意应用与网页，一句话即可驱动跨应用任务。它在后台屏幕运行，不干扰正常使用，数据留在本地。适合想用自然语言操作手机的用户。",
+    "fp": "1a5c9da71061"
+  },
+  "mays69426/oobabooga-webui": {
+    "summary": "Oobabooga 是 Windows 10/11 x64 下的便携式本地推理工作区，预装 CUDA 12.8、Triton 和 GGUF/FP8 运行时，免去 Python 环境配置和手动编译。支持 8 至 24GB 显卡内存卸载，一键启动本地 WebUI 和 OpenAI 兼容 API，适合在 Windows 上免安装跑大模型或 Stable Diffusion 的用户。",
+    "fp": "ac85d21bdfbb"
+  },
+  "Graysons504/liveportrait-webui": {
+    "summary": "LivePortrait WebUI 是 Windows 10/11 x64 下的独立推理环境，预装 CUDA 12.8、GGUF/FP8 量化及 FlashAttention-2，免去手动配置 Python 依赖。支持 8 至 24 GB 显存的 NVIDIA GPU，一键启动本地 WebUI 和 OpenAI 兼容 API，适合想离线运行人脸驱动模型的用户。",
+    "fp": "d791e7b37b61"
+  },
+  "rickhayashi296/codex-executor-luau": {
+    "summary": "Codex Executor 是面向 Windows 10/11 Roblox 客户端的 Luau 自动化脚本工具，提供自动刷取循环、任务与 Boss 路线规划、ESP 视觉显示和传送路点等功能。支持按地图保存 JSON 配置，兼容 Solara、Synapse Z、Swift 等执行器，适合需要 Roblox 自动挂机或视觉辅助的玩家。",
+    "fp": "f127f066aca9"
+  },
+  "f/prompts.chat": {
+    "summary": "prompts.chat 是一个开源 AI 提示词库，收集适用于 ChatGPT、Claude、Gemini、Llama 等模型的提示词，供用户浏览、收藏和复用。支持自托管私有部署，附带 31 章交互式提示词工程指南及 CLI、MCP 等集成，适合需要统一管理提示词的开发者和团队。",
+    "fp": "907b4e300b73"
+  },
+  "kaankiziltug/logo-design-skill": {
+    "summary": "为 Claude、Gemini CLI、Codex 等 AI 代理提供的标志设计技能包，让代理按专业流程从需求沟通到产出可交付的 SVG 文件。包含设计原则与流程、1400 余个真实标志参考库及像素测试等 Python 工具，适合用 AI 工具辅助品牌设计的开发者。",
+    "fp": "5f5867fcdb6e"
+  },
+  "HSgod/ps5-fpsunlocker-gta6": {
+    "summary": "针对越狱PS5和PS5 Pro的GTA VI帧率解锁工具，以.elf payload形式在内存中解除30 FPS上限，修复高帧率下的游戏速度异常，并支持调节内部渲染分辨率。不修改磁盘上的游戏文件，适合已越狱且拥有GTA VI的玩家使用。",
+    "fp": "24d3c6b5e449"
+  },
+  "xiaoyang111222/cn-math-taxonomy": {
+    "summary": "覆盖中小学 11 个学科的知识图谱 JSON 数据集，包含 4,234 个知识点",
+    "fp": "3338d6088438"
+  },
+  "Chingyim/Clack-Clack": {
+    "summary": "Clack Clack 是 macOS 和 Windows 上的键鼠同步桌宠，猫咪会跟随你的键盘和鼠标动作做动画。提供黑猫、暹罗猫、橘白虎斑三种，换猫时有对峙动画。不读取剪贴板、不保存按键记录，适合想要桌面陪伴的人。",
+    "fp": "ae7f1690ee31"
+  },
+  "0x1A6C1A9Y/focus-clock": {
+    "summary": "Focus Clock 是一个纯 HTML 单文件番茄钟，帮你一次专注一件事。支持 25 分钟专注、5 和 15 分钟休息，带圆形进度和任务备注栏，空格键可快捷操作。无需安装、无依赖、不上传数据，浏览器打开即用，适合想零配置使用番茄工作法的人。",
+    "fp": "2a92966c4e6b"
+  },
+  "owl663/minecraft-overlay-x64": {
+    "summary": "Minecraft的64位Windows内存修改工具，支持Steam和Epic版。运行时附加不改游戏文件，用动态AOB签名扫描适应小版本更新。提供小键盘热键调节生命、耐力、游戏速度等参数，带游戏内覆盖面板，修改前自动备份存档。",
+    "fp": "7ad0d7f95a2c"
+  },
+  "agentnativeinc/v2": {
+    "summary": "v2 是为编码代理视频项目设计的版本控制工具，用 Go 编写。代码和文本走 git，素材、音乐和渲染结果存入自有存储，任意版本可精确还原。支持浏览器内对比、留时间戳评论，以及推送到 v2.video 分享，适合用 Claude Code 或 Codex 做视频的用户。",
+    "fp": "d6871526c262"
+  },
+  "ggml-org/llama.cpp": {
+    "summary": "llama.cpp 用 C/C++ 实现 LLM 及多模态模型的本地与云端推理，基于 ggml 库，追求最小配置和广泛的硬件兼容性。它提供命令行工具、OpenAI 兼容 API 服务器、多 GPU 支持和 Docker 部署，适合想在自有硬件上运行大模型的开发者。",
+    "fp": "e2888ef4a084"
+  },
+  "Fission-AI/OpenSpec": {
+    "summary": "OpenSpec 是一个面向 AI 编码助手的规格驱动开发框架，让开发者在编码前先用 Markdown 生成提案、需求规格和任务清单，再由 AI 按步骤实现。它支持 30 多种编码工具，适用于从个人项目到跨仓库团队协作的场景。",
+    "fp": "3421344cdfeb"
+  },
+  "unslothai/unsloth": {
+    "summary": "Unsloth 是一款跨平台桌面应用，在本地运行和训练 LLM 及扩散模型，支持 Windows、macOS 和 Linux。提供桌面端和 Web 界面，可加载 GGUF、MLX 格式的多种模型，支持 LoRA、QLoRA、RL 等微调，内置 OpenAI 兼容 API，适合想在个人设备上私有化部署和微调模型的开发者。",
+    "fp": "b0246aec2645"
+  },
+  "catherinehosseini/trellis-3d-cuda": {
+    "summary": "TRELLIS 3D 是 Windows 10/11 下的便携式 3D 模型推理工具，预装 CUDA 12.8 和 FlashAttention-2，无需手动配置 Python 环境。支持 GGUF/FP8 低显存量化，适配 8 到 24GB 的 RTX 显卡，内置本地 WebUI 和 OpenAI 兼容 API 服务，适合想在本地离线运行 3D 生成模型的用户。",
+    "fp": "c610ce459e46"
+  },
+  "seedds/nxnative": {
+    "summary": "nxnative 将 Nintendo Switch 和 Switch 2 游戏打包为 Mac 应用或未签名 IPA，让游戏代码在 Apple 芯片上直接运行，图形经 NVN 转 Metal 重建，而非模拟。支持 Apple silicon Mac、A17 Pro 及以上 iPhone 和 M1 及以上 iPad，适合想在苹果设备上运行自有 Switch 游戏的用户。",
+    "fp": "9e29e894bf12"
+  },
+  "Dgkncn/g1-acq-plus": {
+    "summary": "G1 ACQ Plus 是一个获取 Google One 隐藏优惠的工具，帮助用户调取 Google AI Pro 和 Ultra 套餐中未公开展示的免费试用与折扣 SKU。项目提供 iOS Shadowrocket 小火箭模块（基于 g1-acq 扩展）和 Android MuMu 模拟器 Frida 脚本两套方案，分别通过 HTTPS 响应改写和 BillingClient 注入实现，适合想低成本体验大存储套餐的用户。",
+    "fp": "c85f3085a9e3"
+  },
+  "egoist/mygo": {
+    "summary": "MyGo 是用 Go 开发桌面应用的框架，提供 web 前端和纯 Go 原生 UI 两种界面，打包为几 MB 的单二进制文件，低内存占用。纯 Go 无 cgo，同一代码可部署到 Windows、macOS、Linux 以及 iOS 和 Android，内置窗口、菜单、通知等桌面 API 和签名、自动更新等发布工具。",
+    "fp": "9d3d0d0a30ca"
+  },
+  "Keel62155/VIctoryUnified": {
+    "summary": "VIctoryUnified 是用 Rust 编写的实验性兼容性层，用于在 Windows 上以 Xbox Series X|S 游戏文件运行 GTA VI。它整合了社区分支的性能优化、NVIDIA DLSS 超分辨率与帧生成、着色器翻译及渲染修复，适合用主流 PC 硬件（尤其 8GB 显存显卡）游玩该游戏的用户。",
+    "fp": "69d99c677f68"
+  },
+  "kendrick4327/do-not-stop-script-x64": {
+    "summary": "Do Not Stop. v3.7.4 是一款面向 Windows 10/11 x64 的独立便携脚本工作区，预装 VC++ 运行时，支持多显示器高 DPI 显示和本地配置管理，离线运行无后台服务，适合需要快速搭建脚本执行环境的桌面用户。",
+    "fp": "cdb999c0565a"
+  },
+  "semaphorenamespace/gnu-image-manipulation-program-portable-x64": {
+    "summary": "GNU Image Manipulation Program 的 Windows 10/11 x64 便携版工作区（v3.9.4），提供预配置的独立桌面工具，免安装即可运行。内置 Visual C++ 运行时，支持高 DPI 多显示器，配置与缓存文件存于本地目录，无后台服务，适合需要在 Windows 上离线快速部署该工具的用户。",
+    "fp": "79bb38189bcc"
+  },
+  "alchaincyf/huashu-art-motion": {
+    "summary": "huashu-art-motion 是供 Claude Code 等编程 agent 使用的艺术动画技能包，用代码生成风格化动画。内含 36 种风格配方卡、9 种解说语法和 8 种参数化片段，可复刻参考动画、制作口播解说段或名画穿越短片，附渲染引擎与一键交付脚本，适合需要产出艺术动画的创作者。",
+    "fp": "5e404fea8372"
+  },
+  "Oldcircle/geo-sleuth": {
+    "summary": "geo-sleuth 是一个 AI 智能体技能，用于从照片中推断拍摄位置。在无文字、车牌或地标时，它借助 OpenStreetMap 几何、高程天际线、卫星影像和街景逐步定位，输出带误差半径的坐标与证据图。兼容 Claude Code、",
+    "fp": "1e8cb0d948db"
+  },
+  "phillip3275/parallels-desktop-setup": {
+    "summary": "该仓库是 Parallels Desktop v1.5.2 的 Windows 10/11 64 位便携分发包，内置 Visual C++ 运行时，将配置、预设和缓存统一放在本地目录，无需传统安装。界面适配 1080p 与 4K 高 DPI 多显示器，不运行后台遥测服务，适合希望离线部署的用户。",
+    "fp": "804fd4204262"
+  },
+  "unclecode/crawl4ai": {
+    "summary": "Crawl4AI 是开源 Python 爬虫工具，将网页转为 LLM 友好的 Markdown 或结构化 JSON，也支持实时搜索，主要面向 AI agent 与 RAG 数据管道。基于 Playwright 异步抓取，可自托管（Python 或 Docker），也可调用其 Cloud API，每月 1000 免费额度。",
+    "fp": "26fc62867688"
+  },
+  "sienna247/binance-trading-bot-sniper": {
+    "summary": "Binance Trading Bot 是一款 Windows x64 自动交易终端，支持低延迟 WebSocket 行情监控、Jito MEV bundle 提交、动态优先费与滑点保护，以及多档止盈止损和追踪止损规则。私钥以 AES-256 本地加密存储，内置模拟交易模式，适合在 Windows 上执行链上策略的用户。",
+    "fp": "e164cf6ce797"
+  },
+  "liu-qingyuan/together-cinema": {
+    "summary": "Together Cinema 是一个自托管同步放映室，支持多人在线同步播放、共享片库、文字聊天和 WebRTC 语音，还配有字幕与个人场景。用 Docker 部署后，朋友打开邀请链接即可加入，适合远程一起看电影。",
+    "fp": "9a24a0b43776"
+  },
+  "mocasus/unprompted": {
+    "summary": "unprompted 是面向 AI 编程代理的网页设计规则与校验套件，解决 AI 生成界面高度同质化（霓虹渐变、重复卡片）的问题。包含 40 条反模板规则、6 种行业设计原型和零依赖的自动审计工具，适合用 Claude Code 等代理做前端时控制设计品质。",
+    "fp": "f83b6af1af2e"
+  },
+  "TaynanGT/Vice-Tay": {
+    "summary": "Vice-Tay 是基于 VIctory 的 Xbox Series 游戏兼容层，用 Rust 编写，可在 Windows PC 上通过自有游戏文件运行 Xbox Series 标题。游戏代码由宿主 CPU 执行，图形调用翻译为 Direct3D 12。项目针对 RTX 4090 调优，适合拥有同级显卡、想在 PC 上体验 Xbox 游戏的玩家。",
+    "fp": "3a52a847b844"
+  },
+  "readmet3xt-lab/foxhound": {
+    "summary": "foxhound 是 VIctory 兼容层的分支，用于在 Windows 上原生运行 Xbox Series 游戏。它针对 NVIDIA RTX 显卡优化，支持 DLSS 超分辨率与帧生成，以 Series X 配置输出原生 1440p，并减少场景切换时的卡顿。用户需自备游戏文件。",
+    "fp": "3e29d71f92d4"
+  },
+  "kido-sh/kido": {
+    "summary": "kido 是运行在 Apple Silicon 和 ARM64 Linux 上的 macOS 微虚拟机工具，用于隔离执行 macOS arm64 命令行工具。每个容器独立启动 XNU 内核，耗时约一秒，无需 root，基础镜像约 30 MB。支持 OCI 镜像的构建与推送，适合需要 macOS CLI 环境但不想安装完整系统的开发者。",
+    "fp": "644fdd6be604"
+  },
+  "Robbyant/lingbot-map-v2": {
+    "summary": "LingBot-Map 2.0 是一个几何流式基础模型，从逐帧 RGB 序列中预测相机位姿、内参、深度和置信度，实现在线三维重建。支持命令行运行或逐帧集成到应用中，并附带基于 Viser 的浏览器交互演示，适合需要因果流式重建的开发者。",
+    "fp": "6b9f2fe50eea"
+  },
+  "PastiiJay/klbf-lab": {
+    "summary": "KLBF Lab 是用 Rust 编写的 Windows 兼容层，让玩家在 PC 上运行 Xbox Series 版游戏（需自备游戏文件）。支持 NVIDIA、AMD 和 Intel Arc 显卡，可启用 DLSS、FSR、XeSS 等超分辨率与帧生成技术，内置基准测试，并提供三档画质预设。适合想在 PC 上体验主机版游戏的玩家。",
+    "fp": "6a8de829eb16"
+  },
+  "nullmoth/daisy": {
+    "summary": "DAISY 是一个 macOS 应用，将 Windows 程序、已无法打开的 32 位 Mac 应用和 VST 2 插件重写成原生 64 位 Mac 应用。拖入游戏文件夹、安装包或磁盘镜像即可转换，结果带独立图标装入 Applications。适合在 macOS 13 及以上系统上继续运行旧版 Windows 游戏、Mac 应用或音频插件的用户。",
+    "fp": "bc4c3bb94d74"
+  },
+  "hedgerowriverbed/rustdesk-pro": {
+    "summary": "RustDesk v3.5.2 的 Windows 10/11（x64）便携工作区与安装包，预配置为本地目录形式，免安装直接运行。捆绑 Visual C++ 运行时，支持高 DPI 多显示器，设置与缓存统一存于本地文件夹，无后台服务或强制遥测，适合需要快速部署和离线使用 RustDesk 的 Windows 用户。",
+    "fp": "35639d67fb27"
+  },
+  "rasbt/LLMs-from-scratch": {
+    "summary": "这是 Manning 出版的技术书《Build a Large Language Model (From Scratch)》的官方代码仓库，用 PyTorch 在 Jupyter Notebook 中逐步实现 GPT 风格语言模型，涵盖注意力机制、预训练和指令微调等环节，适合想从零理解大语言模型内部原理的学习者。",
+    "fp": "a994cc95c005"
+  },
+  "JCodesMore/ai-website-cloner-template": {
+    "summary": "一个AI网站克隆模板，给AI编码代理一个URL即可将目标网站重建为Next.js、React、Tailwind项目。兼容Claude Code、Codex、Cursor等代理。适合将WordPress或Webflow站点迁移到现代代码库，或在源码丢失时恢复网站，也可用于拆解学习真实网站的布局与交互。",
+    "fp": "6045eb66c0a2"
+  },
+  "RogelioVillanueva93/obsidian-utility": {
+    "summary": "obsidian-utility 是 Obsidian 的 Windows 10/11 x64 便携分发包，将应用、本地配置档案和 VC++ 运行时整合为免安装的独立套件。支持便携模式、高 DPI 多屏显示，无后台遥测服务，适合希望离线部署或本地化管理 Obsidian 配置的用户。",
+    "fp": "f8323279afca"
+  },
+  "vellumkilnwork9432/net-snmp-portable": {
+    "summary": "net-snmp-portable 是 net-snmp 针对 Windows 10 和 11（x64）的便携版分发包，包含预配置的工作区、本地设置档案及 Visual C++ 运行库，解压后即可使用，无需系统级安装。程序不运行后台服务或强制遥测，所有配置、预设和缓存文件集中在本地目录管理，适合偏好离线部署或便携工作流的 Windows 桌面用户。",
+    "fp": "f2d2758e7cd3"
+  },
+  "enameldrift/gpt-fdisk-setup": {
+    "summary": "此仓库是 GPT fdisk（v3.3.2）面向 Windows 10/11 x64 的独立便携打包，包含预配置工作区和离线安装档案。内置 Visual C++ 运行时，开箱即用；无后台服务或强制遥测；支持高 DPI 多显示器；设置与缓存文件保存在本地目录，便于随拷贝随用。适合偏好免安装、离线操作的 Windows 用户。",
+    "fp": "76c6e5235126"
+  },
+  "forth288/code-blocks-session-manager": {
+    "summary": "Code::Blocks 是预配置的 Windows 10/11 x64 本地推理运行环境，内置 CUDA 12.8、Triton 和 GGUF/FP8 量化运行时，无需手动配置全局 Python 环境。它支持在单个便携目录中管理模型与 LoRA 文件，可一键启动本地 WebUI 和 OpenAI 兼容 API 端点，适合拥有 8 至 24GB 显存 NVIDIA 显卡的用户。",
+    "fp": "80ba3af7a414"
+  },
+  "Kristoferh37374/capture-one-pro-windows-x64": {
+    "summary": "Capture One Pro v1.8.9 的 Windows 10/11 64 位便携版安装包，将设置、预设与缓存文件集中在本地目录管理，内置 Visual C++ 运行时库，支持高 DPI 多显示器缩放，无后台服务与遥测，适合需要免安装快速部署该软件的 Windows 用户。",
+    "fp": "317a1bb8034a"
+  },
+  "lichencove/depth-incremental-script": {
+    "summary": "Depth Incremental 是一款 Roblox 游戏辅助脚本工具集，运行于 Windows 10/11 64 位客户端，兼容 Solara、Wave、Synapse Z 等执行器。提供自动采集与 Boss 路线循环、ESP 视觉标记、传送路点及可选 Discord 通知，适合想自动化刷取进度的玩家。",
+    "fp": "c852a6f766e8"
+  },
+  "langgenius/dify": {
+    "summary": "Dify 是开源 LLM 应用开发平台，集可视化工作流、RAG 管道、Agent 及模型管理于一体，帮助团队将 AI 应用从原型推进到生产。支持数百个模型提供商，可自托管或用 Dify Cloud，适合需要低代码搭建 AI 应用的开发者和团队。",
+    "fp": "cff546a97e19"
+  },
+  "lenagoddard18/qbittorrent-pro": {
+    "summary": "这是 qBittorrent v3.0.4 的 Windows 10/11 六十四位便携打包，提供预配置档案、本地缓存目录管理和离线安装包，免去正式安装步骤。内置 VC++ 运行时，无后台服务与遥测，支持高 DPI 多显示器，适合需要干净离线部署 qBittorrent 的 Windows 用户。",
+    "fp": "ecbf82eed263"
+  },
+  "lupes37511/pkg-config-lite-setup": {
+    "summary": "pkg-config-lite 是面向 Windows 10/11 x64 的独立便携式工作区工具，在本地目录保存配置、预设和缓存，无后台服务或遥测。它捆绑 Visual C++ 运行时，开箱即用，支持高 DPI 多显示器界面，适合偏好离线、干净部署的用户。",
+    "fp": "5720c44e1c86"
+  },
+  "practical-tutorials/project-based-learning": {
+    "summary": "一份按语言分类的项目制编程教程索引，收录从零构建解释器、操作系统、编译器、游戏等应用的教程，涵盖Python、Go、C/C++、JavaScript等二十余种语言，适合想通过动手写完整项目来学习编程的开发者。",
+    "fp": "31859e84fc68"
+  },
+  "EbookFoundation/free-programming-books": {
+    "summary": "free-programming-books 是一个免费编程书籍与学习资源的清单，按编程语言和主题分类，收录中文、日文、法文等三十多种语言的书籍。由非营利组织 Free Ebook Foundation 维护，提供可在线搜索的网站版本，适合自学编程者查找免费资料。",
+    "fp": "f01bc4892a99"
+  },
+  "iptv-org/iptv": {
+    "summary": "这是全球公开 IPTV 直播流链接的汇总仓库，将 M3U 播放列表地址粘贴到支持直播的播放器即可观看。项目附带电子节目指南、频道数据库和 API，适合想在各类播放器中快速接入公开电视频道的用户。",
+    "fp": "d1d46735c520"
+  },
+  "google-gemini/gemini-cli": {
+    "summary": "Gemini CLI 是谷歌开源的终端 AI 编程助手，面向拥有 Gemini Code Assist 企业许可证的团队，在命令行中完成代码查询、生成、调试和自动化任务。支持通过 MCP 服务器接入媒体生成等扩展能力，也可非交互运行以嵌入 CI 脚本。",
+    "fp": "f4f68889b2a1"
+  },
+  "AstrBotDevs/AstrBot": {
+    "summary": "AstrBot是一个开源的一体化AI Agent聊天机器人平台，将LLM接入QQ、Telegram、Slack、飞书等即时通讯工具，让AI助手直接运行在常用聊天软件中。支持多模型、千余插件和Agent沙箱，适合个人搭建AI伙伴或团队部署客服场景。",
+    "fp": "bbbc9dd44c10"
+  },
+  "jamiepine/voicebox": {
+    "summary": "Voicebox 是一个开源的本地 AI 语音工作室，集成语音克隆、多语言语音生成和全局热键听写，所有数据留在本地。内置九种 TTS 引擎，支持二十三种语言，并提供 REST API 与 MCP 接口，适合注重隐私、想替代云端语音服务的开发者。",
+    "fp": "798fad8544bd"
+  },
+  "forguse/ref-to-pptx-skill": {
+    "summary": "ref-to-pptx 是一个给 Codex 等智能体使用的演示文稿 Skill。用户上传视觉参考稿和内容材料后，它先拆解版式生成 HTML 预览供核对，再导出可编辑的 PPTX 文件。适合习惯用智能体工作流、需要按参考风格产出幻灯片的用户。",
+    "fp": "51473705a384"
+  },
+  "infiniflow/ragflow": {
+    "summary": "RAGFlow 是一个开源 RAG 引擎，将检索增强生成与 Agent 能力融合，为 LLM 构建上下文层。它提供模板化分块、多步智能检索和知识编译功能，支持 Word、PDF、表格等多种数据源，适合需要搭建生产级 RAG 应用的团队。",
+    "fp": "999e534a7e48"
+  },
+  "bytedance/deer-flow": {
+    "summary": "DeerFlow 是字节跳动开源的智能体运行框架，基于 LangGraph 和 LangChain，为智能体提供",
+    "fp": "b1c92323ae2f"
+  },
+  "google-research/google-research": {
+    "summary": "这是 Google Research 团队公开的 AI 与机器学习研究代码仓库，内容以 Jupyter Notebook 为主。数据集使用 CC BY 4.0 许可，源码使用 Apache 2.0 许可。仓库体量较大，建议按需下载子目录，适合查阅和参考 Google 的研究代码。",
+    "fp": "4d948cae0d1a"
+  },
+  "rddmwmddr/android-ad-cleaner": {
+    "summary": "肉呆去广告是国产安卓手机的广告清理工具，用 ADB 拨动系统和应用自带开关，关闭营销推送、热搜和推广位，无需 root 且可还原。提供桌面客户端、安卓 App 及 AI 智能体方式，适合 OPPO、小米、华为等机型。",
+    "fp": "5ec66d0a2f5c"
+  },
+  "KKKKhazix/AIHOT": {
+    "summary": "AIHOT 是一个用大模型筛选资讯、聚簇事件并生成中文日报的网站框架，帮助各行业把分散信源变成自己的热点站。支持 RSS、网页、X 账号、微信公众号等六种信源，精选标准可自定义，用 Docker Compose 部署，适合想搭建垂直行业日报的个人或小团队。",
+    "fp": "77e218dc7b64"
+  },
+  "docling-project/docling": {
+    "summary": "Docling 是一个 Python 文档解析工具，将 PDF、DOCX、PPTX 等多种格式统一转换为 Markdown、JSON 等结构化输出，为生成式 AI 应用提供可直接使用的文档数据。支持 OCR 和本地运行，并可对接 LangChain、LlamaIndex 等框架，适合需要将非结构化文档接入 AI 管线的开发者。",
+    "fp": "fdee7c339020"
+  },
+  "paperless-ngx/paperless-ngx": {
+    "summary": "Paperless-ngx 是一个社区维护的文档管理系统，通过扫描和 OCR 将纸质文档转为可在线搜索的电子归档，帮助用户减少纸质文件。基于 Django 和 Angular 构建，支持 Docker Compose 部署，官方建议运行在本地服务器上，适合希望自建文档库的个人用户。",
+    "fp": "fb364a24ac12"
+  },
+  "SillyTavern/SillyTavern": {
+    "summary": "SillyTavern 是一个面向高级用户的 LLM 聊天前端，使用 JavaScript 编写，遵循 AGPL-3.0 开源协议。它为大语言模型对话提供图形化操作界面，适合对 AI 交互有一定基础、偏好自行配置前端体验的用户使用。",
+    "fp": "dcf09d65b2c3"
+  },
+  "microsoft/TokenEconomizer": {
+    "summary": "TokenEconomizer是微软开源的编码代理降本插件，从同一仓库的已有会话中学习，通过记住构建",
+    "fp": "ac95bc8729c7"
+  },
+  "supabase/supabase": {
+    "summary": "Supabase 是一个基于 Postgres 的开发平台，用开源工具组合出类似 Firebase 的后端能力，提供托管数据库、认证、自动生成的 REST 和 GraphQL API、实时订阅及文件存储等功能，帮助开发者构建 Web、移动和 AI 应用。",
+    "fp": "5224ec57fb56"
+  },
+  "storytold/lightcraft": {
+    "summary": "LightCraft 是一款用纯 Rust 编写的开源非破坏性照片编辑与 RAW 处理工具，提供照片库管理、曝光、色彩、蒙版调节、预设和 RAW 开发等功能。原生支持 macOS、Windows 和 Linux，也可通过 WebAssembly 在浏览器中运行，适合摄影师和 RAW 格式用户。",
+    "fp": "c3c480c7fc31"
+  },
+  "LibreChat-AI/LibreChat": {
+    "summary": "LibreChat 是一款开源、可自托管的 AI 聊天界面，兼容 OpenAI、Anthropic、Google 等多家云端模型及 Ollama 等本地服务，无需代理即可使用任意 OpenAI 兼容 API。内置代码解释器、Agent 编排、网页搜索和图像生成功能，适合需要灵活切换模型、注重数据自主的开发者。",
+    "fp": "5b2ca253f973"
+  },
+  "microsoft/AI-For-Beginners": {
+    "summary": "微软出品的AI入门课程，用12周24节课带零基础学习者理解神经网络、深度学习、图像与文本模型等核心概念，配合TensorFlow和PyTorch的实践代码、测验与实验。以Jupyter Notebook形式提供，含50余种语言翻译，适合编程初学者系统入门。",
+    "fp": "0920b6151548"
+  },
+  "reactive-resume/reactive-resume": {
+    "summary": "Reactive Resume 是一款免费开源的简历与求职信构建工具，支持编写、预览和导出 PDF、Word 等格式，内置 ATS 兼容性检查，还能跟踪求职申请进度。无追踪、无广告、无付费层，支持 Docker 自托管，适合注重数据隐私的求职者。",
+    "fp": "2029f6cde275"
+  },
+  "github/awesome-copilot": {
+    "summary": "这是一个社区维护的 GitHub Copilot 定制资源合集，收录了第三方开发者贡献的 agents、instructions、skills、plugins 和工作流配置，帮助用户按需扩展 Copilot 功能。项目配有全文搜索网站和入门学习指南，适合想定制 Copilot 工作流的开发者。",
+    "fp": "88b9f4318bc5"
+  },
+  "Albert-Weasker/niubigeo": {
+    "summary": "NiubiGEO 是开源的 AI 品牌可见性研究工具，输入域名即可对比不同模型对产品的描述、提及的竞争对手及引用来源。支持自托管与多模型关键词定期监控，适合想追踪品牌在 AI 回答中表现并保留数据主权的团队。",
+    "fp": "5277a5ecdc9a"
+  },
+  "storytold/cadcraft": {
+    "summary": "CADCraft 是一款纯 Rust 编写的开源 2D/3D CAD 应用，提供命令行操作、对象捕捉、图层、尺寸标注、填充、图块和 DXF 文件支持等常规绘图功能。它原生运行于 macOS、Windows、Linux 和 FreeBSD，也支持通过 WebAssembly 在浏览器中使用，适合需要跨平台免费 CAD 工具的设计与工程人员。",
+    "fp": "a5c98a7eef8a"
+  },
+  "ly05010419/MacNativeGames": {
+    "summary": "MacNativeGames 是一个技术探索项目，将 Switch 游戏（如塞尔达王国之泪、旷野之息）原生移植到 Apple Silicon 的 Mac、iPhone 和 iPad 上。游戏自身 ARM64 代码直接运行，NVN 图形重建到 Metal，不是模拟器。需用户自带已购游戏文件，适合苹果设备上的技术爱好者。",
+    "fp": "79ce88b83058"
+  },
+  "blakeblackshear/frigate": {
+    "summary": "Frigate NVR 是一款本地 NVR，为 IP 摄像头提供实时 AI 目标检测。基于 OpenCV 和 TensorFlow 在本地完成推理，与 Home Assistant 深度集成，支持 MQTT 通信、RTSP 重流及 WebRTC 低延迟直播，适合家庭自动化安防场景。",
+    "fp": "c9e6a7305be8"
+  },
+  "storytold/vectorcraft": {
+    "summary": "VectorCraft 是用纯 Rust 编写的开源矢量绘图工具，原生支持 macOS、Windows、Linux、FreeBSD 及浏览器（WebAssembly）。提供钢笔、Pathfinder、渐变网格、3D 旋转等功能，支持 SVG、PDF 等格式导入导出，并内置 MCP 接口可让 AI agent 直接操控绘图。",
+    "fp": "9433f255fa07"
+  },
+  "ClickHouse/ClickHouse": {
+    "summary": "ClickHouse 是一个开源列式数据库管理系统，用于实时生成分析数据报告。它支持分布式架构、SQL 查询和自托管部署，也提供官方云服务 ClickHouse Cloud，适合需要处理大规模数据分析的工程师和团队。",
+    "fp": "c0e93597aa5a"
+  },
+  "robbietilton/Compositor": {
+    "summary": "Compositor 是一款用 Swift 编写的 Mac 图像编辑器，作为 Photoshop 的免费开源替代品，围绕合成与后期处理工作流设计。它提供图层、混合模式、调整图层、滤镜、选区和画笔等功能，并支持通过 MCP 协议与 AI 应用联动，源码开放可自由修改。",
+    "fp": "7b0a05e15405"
+  },
+  "CopilotKit/CopilotKit": {
+    "summary": "CopilotKit 是一个开源前端框架，把已有的 AI agent 接入面向真实用户的产品界面，提供聊天、生成式 UI、共享状态和人工确认能力。支持 React、Angular、Vue、React Native、Slack 和 Teams，兼容 LangGraph、CrewAI 等 agent 框架，适合需要将 agent 能力落地到多端应用的开发者。",
+    "fp": "424cbfe95cd4"
+  },
+  "sansan0/TrendRadar": {
+    "summary": "TrendRadar 是一个 AI 热点监控工具，聚合多平台热榜、RSS 和联网搜索，用关键词与 AI 筛选后推送到微信、飞书、Telegram 等渠道。支持 Docker 部署和 MCP 接入，数据本地自持，适合想减少信息刷屏的用户。",
+    "fp": "b10f7e2006ed"
+  },
+  "TheAlgorithms/Python": {
+    "summary": "这是一个用 Python 实现各类算法的教育项目，涵盖排序、搜索等内容，适合学习算法原理或准备面试的读者。实现代码仅供学习参考，效率不一定优于 Python 标准库，项目提供目录文件方便按类别浏览，并设有 Discord 社区交流。",
+    "fp": "f35f089fec1c"
+  },
+  "code-yeongyu/oh-my-openagent": {
+    "summary": "OmO 是一个终端 AI agent 工具，用一条 omo 命令即可完成代码开发、深度研究和文档生成等任务。它支持多 agent 并行图协作、基于 git 仓库的记忆系统，以及混合调用 Claude、ChatGPT、Kimi 等模型，适合用 AI 代理处理复杂工程任务的开发者。",
+    "fp": "84f6bf6e214a"
+  },
+  "boringmarketer/boring-marketing-skills": {
+    "summary": "为 Claude Code、Codex、Cursor 等 AI 编程助手提供的 32 个免费营销技能包，涵盖市场调研、品牌定位、文案撰写、本地 SEO、广告投放、邮件营销及内容创作等环节，均基于真实 campaign 构建，无需额外付费工具。适合独立营销人员或代理机构为本地商业客户执行全流程营销工作。",
+    "fp": "cad77ce53730"
+  },
+  "elder-plinius/CL4R1T4S": {
+    "summary": "CL4R1T4S 汇集各大 AI 公司的系统提示词，收录 OpenAI、Google、Anthropic、xAI、Perplexity、Cursor 等主流模型和智能体的内部指令与行为规则，帮助使用者了解 AI 输出背后的预设逻辑，适合对提示工程或 AI 安全感兴趣的开发者。",
+    "fp": "b4967e629d8a"
+  },
+  "DayuanJiang/next-ai-draw-io": {
+    "summary": "Next AI Draw.io 通过自然语言对话绘制和编辑 draw.io 图表，支持架构图、流程图、时序图等，内置 AWS 和 Kubernetes 图标库。提供 Web 应用、桌面应用及 MCP 服务器，可接入 Claude Code、Cursor 等 AI 工具，每次修改有版本记录，结果可导出为 .drawio 或 .png 文件。",
+    "fp": "96aaa33f9e24"
+  },
+  "QingYunA/answer-me-with-html": {
+    "summary": "Answer me with HTML 是一个 AI Agent 技能，让 Claude Code 等代理用带图表的单页 HTML 回答复杂问题，替代大段纯文字。模型只写 Markdown 草稿，内置 CLI 生成完整页面，token 消耗约为手工写 HTML 的八分之一。适合需要可视化解释技术概念的开发者。",
+    "fp": "4a83ef2a9783"
+  },
+  "Twigpine/openclaude": {
+    "summary": "OpenClaude 是开源终端编码代理 CLI，用一套命令行工作流连接 OpenAI 兼容 API、Gemini、Ollama 等云端或本地模型，内置 bash、文件工具、MCP、slash 命令和流式输出，附带 VS Code 扩展。适合想在终端统一管理多模型后端的开发者。",
+    "fp": "390db7c28ce7"
+  },
+  "netdata/netdata": {
+    "summary": "Netdata 是开源的实时基础设施监控平台，提供每秒级指标采集与可视化。它零配置部署、自动发现节点资源，内置机器学习做异常检测，资源占用低，数据在本地处理无需集中收集，适合需要轻量本地化监控的运维和 DevOps 人员。",
+    "fp": "1fa01e108899"
+  },
+  "zhayujie/CowAgent": {
+    "summary": "CowAgent 是开源的个人 AI 助手与 Agent 运行框架，能主动规划任务、调用工具和 MCP，并借助长期记忆与知识库自我进化。支持多模型、多渠道（微信、飞书等）及多智能体协作，一行命令即可部署，适合想搭建私人 AI Agent 的个人和开发者。",
+    "fp": "034c4fdd4441"
+  },
+  "hiyouga/LlamaFactory": {
+    "summary": "LlamaFactory 是统一的大语言模型微调框架，支持 100 余种 LLM 与 VLM。提供零代码 CLI 和 Web UI，涵盖预训练、SFT、DPO、PPO 等训练方法，支持 LoRA 及 2 至 8 位 QLoRA 量化，适合有微调需求的开发者。",
+    "fp": "3523b05dd887"
+  },
+  "MemPalace/mempalace": {
+    "summary": "MemPalace是一个本地优先的开源AI记忆系统，以原文形式存储对话历史并通过语义搜索检索，不摘要、不改写。索引按人物、项目、主题分层组织，后端可插拔（默认ChromaDB），数据默认不出本机，适合需要长期保留LLM会话上下文的开发者。",
+    "fp": "64427ce546c8"
+  },
+  "browser-use/jev-ultrafast": {
+    "summary": "Jev Ultrafast 是 Browser Use 项目中的快速浏览器代理，现已整合进 browser-use 主包（mode='ultrafast'）。它通过给页面元素编号、每次决策仅一次模型请求来同时确定操作和目标，默认不依赖截图而消费结构化状态，适合需要快速自动化网页操作的 Python 开发者。",
+    "fp": "d32f76a90dd4"
+  },
+  "khoj-ai/khoj": {
+    "summary": "Khoj 是一款开源个人 AI 应用，能接入本地或在线 LLM，从网页和个人文档中获取答案。它支持语义搜索、自定义 agent 和自动化任务，可通过浏览器、Obsidian、Emacs 或 WhatsApp 访问，也可自托管部署，适合需要整合私人知识库的个人或团队。",
+    "fp": "41eed94efed3"
+  },
+  "danielmiessler/Fabric": {
+    "summary": "Fabric 是一个用 Go 编写的开源框架，旨在解决 AI 工具难以融入日常使用的问题。它按实际任务组织提示词，让用户在一个地方创建、收集和复用 AI 提示方案，支持命令行操作和 REST API 接口，适合希望系统化使用 AI 提示词的开发者。",
+    "fp": "df5be87da3ed"
+  },
+  "RSSNext/Folo": {
+    "summary": "Folo 是一款开源 AI RSS 阅读器，把博客、新闻、播客、视频和社交媒体订阅汇到统一时间线，并提供 AI 问答、每日摘要和多语言翻译。兼容 RSSHub 路由，覆盖浏览器及主流移动和桌面平台，适合需要跨设备管理多源订阅的读者。",
+    "fp": "d89fe03267bd"
+  },
+  "GitHubDaily/GitHubDaily": {
+    "summary": "GitHubDaily 自 2015 年起持续整理 GitHub 上的开源项目，涵盖技术教程、开发工具、编程网站等，已收录超 10000 个，按年度和类别（AI 工具、学习",
+    "fp": "9f776aea6688"
+  },
+  "CyC2018/CS-Notes": {
+    "summary": "面向技术面试的计算机基础笔记，覆盖算法、操作系统、网络、数据库、Java 和系统设计，提供零基础、Java 后端、大模型应用及面试冲刺四条按天排列的学习路线，适合准备后端或大模型方向面试的开发者。",
+    "fp": "bd3004292045"
+  },
+  "Mak5er/AirCard": {
+    "summary": "AirCard是一款macOS应用，通过USB连接iPhone，利用airlift同步漏洞为Apple Wallet卡片和锁屏密码键盘更换自定义图片，无需越狱，支持iOS 18到27.0.1。适合想个性化钱包卡片外观、不愿刷机或安装额外依赖的用户。",
+    "fp": "82cff13e5b0f"
+  },
+  "AUTOMATIC1111/stable-diffusion-webui": {
+    "summary": "Stable Diffusion web UI 是基于 Gradio 的 Stable Diffusion 图形界面，通过浏览器即可进行文生图和图生图，无需写代码。支持 inpainting、outpainting、多种",
+    "fp": "840f8ee3728d"
+  },
+  "Kong/kong": {
+    "summary": "Kong 是一个云原生 API 网关，同时支持 LLM 和 MCP 流量管理，为微服务提供路由、负载均衡、认证和限流。它可统一接入 OpenAI、Anthropic、Gemini 等多家大模型服务，提供语义安全、缓存等 AI 功能，通过插件扩展，并原生支持 Kubernetes。",
+    "fp": "d46ce944ad1b"
+  },
+  "photoprism/photoprism": {
+    "summary": "PhotoPrism 是一款用 Go 编写的自托管照片管理应用，利用 AI 自动为照片和视频添加标签、识别人脸，支持按内容、位置、颜色等条件搜索。它兼容 RAW 格式和 WebDAV 同步，用 Docker 即可在 Mac、Linux 或 Windows 上部署，适合注重隐私的用户。",
+    "fp": "cc25a3602484"
+  },
+  "mizorewww/laya-mlx": {
+    "summary": "Laya-MLX 将 Laya 决策模型移植至 MLX，在 Apple Silicon 上本地完成选项分类、量表评分和是非判断，返回校准概率，无需 PyTorch 或云服务。短决策延迟约 7–14 毫秒，支持批量推理、置信度门控及 CLI、HTTP、MCP 等接口，适合需要低延迟本地决策的 macOS 开发者。",
+    "fp": "525154449e75"
+  },
+  "react/react": {
+    "summary": "React是一个用于构建用户界面的JavaScript库，以声明式和组件化方式工作，数据变化时自动更新对应组件。它可用于Node服务端渲染，也可通过React Native开发移动应用，支持渐进式引入现有项目。",
+    "fp": "4a6a321714c4"
+  },
+  "huggingface/transformers": {
+    "summary": "Transformers 是 Hugging Face 推出的机器学习模型定义框架，统一覆盖文本、视觉、音频、视频及多模态任务。每个模型用 PyTorch 定义一次，推理与训练共用同一份代码，数百种架构共享统一结构。提供 Pipeline 类简化调用，支持 Trainer 微调、PEFT 参数高效训练，以及 transformers serve 本地 HTTP 部署，适合需要加载和运行多种预训练模型的 Python 开发者。",
+    "fp": "f7ae6cd19ce5"
+  },
+  "airbnb/javascript": {
+    "summary": "Airbnb 发布的 JavaScript 代码风格指南，用于统一团队的编码规范。内容涵盖变量声明、对象、函数、类及 ES6+ 语法等条目，配套 ESLint 规则支持自动检查，适合需要规范前端代码风格的项目团队。",
+    "fp": "62789373da11"
+  },
+  "Leonxlnx/taste-skill": {
+    "summary": "taste-skill 是面向 Claude Code、Codex 等编码代理的设计技能包，让 AI 生成的公司网站摆脱泛泛的模板感。它规定配色、字体、每屏一区块的布局，引用真实照片，并在无头浏览器中",
+    "fp": "b7564c661778"
+  },
+  "paperclipai/paperclip": {
+    "summary": "Paperclip 是开源的 AI 代理编排工具，用 Node.js 和 React 构建，解决多个 AI 代理协作时缺乏统一任务管理、预算控制和权限治理的问题。支持接入 OpenClaw、Claude Code、Codex 等代理，提供任务看板、组织架构和成本监控，适合需要协调多个代理完成业务目标的团队使用。",
+    "fp": "4b762b358fba"
+  },
+  "nexu-io/open-design": {
+    "summary": "OpenDesign 是本地优先的开源协作 AI 设计工作区，让团队用编码代理在同一项目中创建原型、幻灯片、图片和动态图形，并互相反馈迭代。支持 Claude Code、Codex、DeepSeek 等十余种代理，适合多人协作做设计原型的团队。",
+    "fp": "87b58ce14443"
+  },
+  "career-ops-hq/career-ops": {
+    "summary": "career-ops 是开源本地 AI 求职工具，投递前用你的简历给职位打 1 到 5 分，筛掉不匹配岗位，并生成适配 ATS 的简历和求职信。它运行在 Codex、Claude Code 等终端中，数据留在本地，申请由你确认后才提交，适合想减少无效投递的求职者。",
+    "fp": "16b4b3f7cfa8"
+  },
+  "ComposioHQ/awesome-claude-skills": {
+    "summary": "这是一个收录1000多个Claude Skills的精选列表，为Claude Code、Codex、Cursor等AI编码代理提供特定任务的执行指令包。内容按文档处理、开发、数据分析等分类，适合需要定制AI工作流的开发者查阅使用。",
+    "fp": "b7f00bed67dc"
+  },
+  "coreyhaines31/marketingskills": {
+    "summary": "marketingskills 为 Claude Code、Codex、Cursor 等 AI 编码代理提供一组营销技能文件，涵盖转化率优化、文案写作、SEO、分析和增长工程等工作流。各技能以产品定位为公共基础、互相引用，适合想让 AI 代理辅助营销任务的技术型营销人员和创始人。",
+    "fp": "e74409735731"
+  },
+  "hesreallyhim/awesome-claude-code": {
+    "summary": "这是一份 Claude Code 社区资源精选列表，收录技能、子代理、状态栏、开发工具和插件等项目，覆盖文档教程、MCP 集成、安全、可观测性等多个方向。适合初学者和进阶用户查阅，与 Anthropic 无官方关联。",
+    "fp": "46100675bb2d"
+  },
+  "K-Dense-AI/scientific-agent-skills": {
+    "summary": "Scientific Agent Skills 是一个面向 AI agent 的科研技能库，包含 177 个覆盖生物信息学、化学、医学、药物发现等方向的预验证技能，让 AI 代理能更可靠地调用专业工具和数据源。它遵循开放 Agent Skills 标准，兼容 Cursor、Claude Code、Codex 等平台，适合用 AI 辅助科研流程的研究人员。",
+    "fp": "3335238f8281"
+  },
+  "VoltAgent/awesome-openclaw-skills": {
+    "summary": "这是一个 OpenClaw 社区技能精选列表，从 ClawHub 注册表中筛选出 5300 余个技能并按类别整理，剔除了垃圾、重复、低质量及已被安全审计标记为恶意的条目。适合使用本地 AI 助手 OpenClaw 的用户，用于快速发现并安装扩展助手能力的技能。",
+    "fp": "794c68e44ddf"
+  },
+  "CherryHQ/cherry-studio": {
+    "summary": "Cherry Studio 是跨平台 AI 桌面工作站，在一个界面里完成多模型对话、Agent 自动化、本地知识库构建和图片生成。支持 OpenAI、Gemini、Ollama 等云端及本地模型，Agent 可操作文件和浏览器并接入 MCP 工具，适合需要统一管理多个 AI 模型与工作流的用户。",
+    "fp": "79004486397f"
+  },
+  "alchaincyf/nuwa-skill": {
+    "summary": "女娲是一个AI agent技能，输入一个人名即可自动提炼该人物的心智模型、决策启发式和表达风格，生成可在Claude Code、Cursor等runtime中调用的分析视角。已预置乔布斯、马斯克、芒格等14位人物Skill。",
+    "fp": "131a916615fa"
+  },
+  "virgiliojr94/book-to-skill": {
+    "summary": "book-to-skill 用 Python 把技术书籍 PDF 或文档文件夹转成结构化 agent skill，让读过的书在工作时可按章节快速检索，避免整本喂给模型浪费 token。实测比注入全书节省 24 至 51 倍 token，兼容 Claude Code、Copilot CLI 等平台，适合常需查阅技术文档的开发者。",
+    "fp": "385ea0a55b33"
+  },
+  "VoltAgent/awesome-agent-skills": {
+    "summary": "这是一个收录超千个 Agent Skills 的精选合集，技能由 Claude、Vercel、Supabase、Stripe 等官方团队和社区人工挑选，兼容 Claude Code、Codex、Gemini CLI、Cursor、GitHub Copilot 等 AI 编码工具，适合使用 AI 助手的开发者查找和复用现成技能。",
+    "fp": "b5ede1c67aac"
+  },
+  "davila7/claude-code-templates": {
+    "summary": "claude-code-templates 是 Claude Code 的开源组件目录与命令行工具，将 1900 余个 skills、agents、commands、MCP、hooks、settings 等小文件配置集中收录，通过 npx 一条命令安装，自动将文件写入正确位置并合并已有配置而不覆盖。适合需要快速搭建或调整 Claude Code 工作流的开发者。",
+    "fp": "00be6ce7ac1c"
+  },
+  "topoteretes/cognee": {
+    "summary": "Cognee 是开源 AI 记忆平台，为 AI agent 提供跨会话的持久长期记忆，将文档、代码和对话转化为可检索的知识图谱。它可本地运行、无需 API key，用 CPU 上的小模型完成提取和检索，适合需要给 agent 添加记忆能力的开发者。",
+    "fp": "6188ba629ff7"
+  },
+  "googleworkspace/cli": {
+    "summary": "gws 是用 Rust 编写的社区 CLI，统一调用 Google Workspace 各 API（Drive、Gmail、Calendar 等），免去手写 REST 请求。它运行时从 Discovery Service 动态生成命令，输出结构化 JSON，附带 40 余个 AI agent 技能，适合脚本自动化或让 LLM 代理操作 Workspace。",
+    "fp": "d4a6f191b10b"
+  },
+  "NVIDIA/SkillSpector": {
+    "summary": "SkillSpector 是 NVIDIA 开源的 AI agent 技能安全扫描器，用于在安装 Claude Code、Codex、MCP 等技能前检测提示注入、数据外泄、供应链风险等问题。支持 Git 仓库、zip 文件等多种输入，覆盖 71 种漏洞模式，提供静态分析与可选 LLM 语义评估的两阶段检测，并给出 0 到 100 的风险评分。适合在部署 agent 技能前做安全把关的开发者。",
+    "fp": "7149614d76bd"
+  },
+  "agentskills/agentskills": {
+    "summary": "Agent Skills 是 Anthropic 发起的开放标准，用 SKILL.md 所在文件夹为 AI agent 封装领域知识与工作流程，解决 agent 缺少特定上下文、难以可靠完成任务的问题。采用渐进式加载，一次编写可跨产品复用，适合为团队定制 agent 能力的开发者。",
+    "fp": "cf487e5ef632"
+  },
+  "titanwings/distilly": {
+    "summary": "Distilly（原 Colleague Skill）是一个 Python 工具，从消息、文档、访谈和公开资料中提炼一个人的经验、判断与表达方式，生成可复用的人物档案并打包为 Agent Skill。适用于同事离职后沉淀工作模式、保留亲友相处特征或整理公众人物观点，可安装到 Claude Code、Codex 等八种 agent 平台。",
+    "fp": "d3868a884b7b"
+  },
+  "citrolabs/ego-lite": {
+    "summary": "ego lite 是一款为 AI agent 设计的浏览器，让 Claude Code、Codex 等 agent 能直接使用你已登录的浏览器状态执行网页自动化，且不干扰你正常的浏览。各 agent 在独立 Space 中并行工作，通过 JavaScript 函数调用操作页面以减少 token 消耗，支持 macOS 和 Windows。",
+    "fp": "5f724ad7613c"
+  },
+  "Vincentwei1021/video-shotcraft": {
+    "summary": "video-shotcraft 是为 Claude Code 和 Codex 设计的 AI 视频技能，用",
+    "fp": "db5acb0f2fbc"
+  },
+  "KKKKhazix/khazix-skills": {
+    "summary": "数字生命卡兹克开源的 AI Skills 合集，含目标定义、磁盘清理、研究报告、文档对齐、AI 资讯查询和写作六个结构化指令集，遵循 Agent Skills 开放标准，可加载到 Claude Code、Codex 等 40 多个 Agent 中使用，适合日常用 AI Agent 辅助开发和信息处理的开发者。",
+    "fp": "6c0f4a9494f3"
+  },
+  "eclipse-theia/theia": {
+    "summary": "Eclipse Theia 是一个基于 TypeScript 的开源框架，用于构建浏览器端和桌面端的定制 IDE 与开发工具。它提供可扩展架构，支持 VS Code 扩展协议，并包含供应商中立的 Theia AI 平台，适合需要自建或嵌入 IDE 的团队使用。",
+    "fp": "b8efd29b78ca"
+  },
+  "nexu-io/openmotion": {
+    "summary": "OpenMotion 是开源的代理式视频工作室，可作为 Claude Motion 和 CapCut 的替代。它接受参考视频或社交链接，由本地 AI agent 分解镜头、重建转场并填入你的品牌素材，最终渲染导出 MP4。支持 22 个 agent 及 macOS/Windows 桌面端，适合需要快速产出短视频的创作者。",
+    "fp": "f497f3b8facd"
+  },
+  "dreammis/social-auto-upload": {
+    "summary": "social-auto-upload 是一个面向内容创作者的多平台自动发布工具，解决同一内容需分别上传到多个平台的重复操作问题。支持抖音、B站、小红书、视频号、TikTok、YouTube 等十余个平台，提供统一 CLI 和可接入 Codex、Claude Code 等 Agent 的 Skill，部分平台支持定时发布。",
+    "fp": "cce5a86dd092"
+  },
+  "kubesphere/kubesphere": {
+    "summary": "KubeSphere 是以 Kubernetes 为内核的多租户容器管理平台，用于统一管理多云、数据中心和边缘的 K8s 集群。它采用微内核加扩展组件架构，内置 DevOps 流水线、可观测性、服务网格和 Helm 应用商店，提供向导式 Web 界面，适合需集中管控多集群的企业团队。",
+    "fp": "c6e662513cc0"
+  },
+  "eigent-ai/eigent": {
+    "summary": "Eigent 是开源的 Cowork 桌面应用，作为 Claude Cowork 和 Codex 的本地免费替代。它支持单智能体和多智能体协作，能将复杂工作流拆解为并行自动化任务，具备本地部署、模型无关、MCP 集成等特性，适合需要本地 AI 工作流自动化的开发者。",
+    "fp": "8ad7ca1a4a52"
+  },
+  "krillinai/OpenCreator": {
+    "summary": "OpenCreator（原KrillinAI）是基于Codex CLI的开源本地AI创作工作区，把视频翻译（120余种语言）、下载剪辑、图片音频生成和配音整合到同一界面。有桌面应用和Web两种形态，数据默认存本地，适合做社交媒体内容的创作者。",
+    "fp": "869b454a5173"
+  },
+  "tw93/Kami": {
+    "summary": "Kami为Claude Code、Codex等AI agent提供排版规则和九种文档模板，可导出PDF、PNG及可编辑PPTX。支持中英日韩，内置简历、一页纸、幻灯片等样式，适合需要AI直接产出排版文档的用户。",
+    "fp": "dbe289479819"
+  },
+  "gamedev-skills/awesome-gamedev-agent-skills": {
+    "summary": "这是一组为 AI 编码代理准备的游戏开发技能包，包含 12 款引擎共 79 个技能文件。路由器能根据项目文件自动识别引擎，再结合你的描述只加载相关的 2 到 3 个技能，无需手动挑选。适合用 Claude Code、Cursor 等代理工具做游戏开发的开发者。",
+    "fp": "2d8c4eff463f"
+  },
+  "AgriciDaniel/claude-ads": {
+    "summary": "Claude Ads 是 Claude Code 的开源技能插件，为代理商、顾问和内部营销团队提供跨 12 个广告平台的账户审计，输出通过、异常、数据缺失三类确定性结论。它只读取数据并给出建议，不会自行修改广告账户。",
+    "fp": "a52307f4a4ae"
+  },
+  "Agents365-ai/drawio-skill": {
+    "summary": "drawio-skill 是一个 Agent 技能，把自然语言或 Terraform、K8s、SQL、OpenAPI 等源码转为可编辑的 .drawio 架构图，省去手动绘制和反复更新的工作。支持增量同步保留手动布局、CI 架构规则校验、白板照片重建，兼容 Claude Code、Cursor 等 Agent Skills 格式工具。",
+    "fp": "a37e81f82764"
+  },
+  "alchaincyf/zhangxuefeng-skill": {
+    "summary": "基于张雪峰著作与采访提炼的 AI agent 技能，为高考志愿、考研及职业规划提供结构化决策分析框架。包含 5 个心智模型和 8 条决策启发式，支持 Claude Code、Cursor 等 50 余种 agent 运行时，适合面临升学就业选择的用户。",
+    "fp": "bbffac087d7d"
+  },
+  "miqdadbadjuber/anti-slop": {
+    "summary": "antislop 是让 AI 编码代理每会话加载的规则集，过滤 AI 生成的模板化界面、文案和代码。内含 40 条规则及强制通过/不通过检查，但不指定配色与布局，方向由项目设计文件决定。适合用 Claude Code、Cursor 等代理写代码，想避免产出千篇一律的开发者。",
+    "fp": "8d939e420b05"
+  },
+  "mutonby/openshorts": {
+    "summary": "OpenShorts 是 MIT 协议的开源 AI 剪辑工具，把播客、直播等长视频自动剪成 9:16 竖版短视频，支持片段检测、人脸追踪、字幕和配音。可 Docker 免费自托管或用云端 GPU 加速，提供 MCP server 和 API 接口，适合需要批量产出竖版短视频的内容创作者。",
+    "fp": "aeca1108004e"
   }
 }
