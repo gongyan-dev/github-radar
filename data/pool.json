@@ -242,7 +242,7 @@
  "Alishahryar1/free-claude-code": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-13"
+  "seen": "2026-12-16"
  },
  "AllenWalkerED/nier-reincarnation-pc": {
   "added": "2026-11-29",
@@ -312,7 +312,7 @@
  "ArnasDon/wacrm": {
   "added": "2026-12-07",
   "source": "clickhouse",
-  "seen": "2026-12-12"
+  "seen": "2026-12-16"
  },
  "AssassinMedicStage/vanitygen-plusplus-Enhanced": {
   "added": "2026-12-11",
@@ -598,11 +598,6 @@
   "added": "2026-12-14",
   "source": "library",
   "seen": "2026-12-16"
- },
- "DelusionalWizard/Delusion": {
-  "added": "2026-12-09",
-  "source": "library",
-  "seen": "2026-12-13"
  },
  "Developing-Gamer/agent-sim": {
   "added": "2026-11-24",
@@ -1367,7 +1362,7 @@
  "LewisOrton/tailremote": {
   "added": "2026-12-08",
   "source": "library",
-  "seen": "2026-12-09"
+  "seen": "2026-12-16"
  },
  "LibreChat-AI/LibreChat": {
   "added": "2026-11-06",
@@ -1654,6 +1649,11 @@
   "source": "seed",
   "seen": "2026-12-16"
  },
+ "OpenSenseNova/SenseNova-Realita": {
+  "added": "2026-12-16",
+  "source": "clickhouse",
+  "seen": "2026-12-16"
+ },
  "OpenSenseNova/SenseNova-Skills": {
   "added": "2026-11-26",
   "source": "seed",
@@ -1773,11 +1773,6 @@
   "added": "2026-12-06",
   "source": "clickhouse",
   "seen": "2026-12-16"
- },
- "ReTerryDavis/ReVIctory": {
-  "added": "2026-12-03",
-  "source": "library",
-  "seen": "2026-12-04"
  },
  "Reukix/Reloc": {
   "added": "2026-11-27",
@@ -2129,11 +2124,6 @@
   "source": "seed",
   "seen": "2026-12-16"
  },
- "VGLALALA/ReVictory-RDNA": {
-  "added": "2026-12-06",
-  "source": "library",
-  "seen": "2026-12-08"
- },
  "VGLALALA/vodka-rdna": {
   "added": "2026-12-14",
   "source": "library",
@@ -2162,6 +2152,11 @@
  "VectifyAI/PageIndex": {
   "added": "2026-11-06",
   "source": "seed",
+  "seen": "2026-12-16"
+ },
+ "VictorTaelin/OptMem": {
+  "added": "2026-12-16",
+  "source": "clickhouse",
   "seen": "2026-12-16"
  },
  "VikashLoomba/copilot-mcp": {
@@ -2713,11 +2708,6 @@
   "added": "2026-11-06",
   "source": "seed",
   "seen": "2026-12-16"
- },
- "anomalyco/opencode-rune": {
-  "added": "2026-11-29",
-  "source": "clickhouse",
-  "seen": "2026-12-05"
  },
  "anomalyco/rune": {
   "added": "2026-11-11",
@@ -3562,7 +3552,7 @@
  "dmtrKovalenko/fframes": {
   "added": "2026-12-05",
   "source": "clickhouse",
-  "seen": "2026-12-12"
+  "seen": "2026-12-16"
  },
  "dnshe/DNSHE-FreeDomains": {
   "added": "2026-12-14",
@@ -3582,7 +3572,7 @@
  "doorlessai/explainer-video": {
   "added": "2026-12-12",
   "source": "library",
-  "seen": "2026-12-13"
+  "seen": "2026-12-16"
  },
  "doorlessai/stickman-video-director": {
   "added": "2026-12-14",
@@ -3647,6 +3637,11 @@
  "earendil-works/pi": {
   "added": "2026-11-06",
   "source": "seed",
+  "seen": "2026-12-16"
+ },
+ "earthtojake/swingverse": {
+  "added": "2026-12-16",
+  "source": "library",
   "seen": "2026-12-16"
  },
  "eclipse-theia/theia": {
@@ -3827,6 +3822,11 @@
  "f/prompts.chat": {
   "added": "2026-11-06",
   "source": "seed",
+  "seen": "2026-12-16"
+ },
+ "facebookresearch/code-proof": {
+  "added": "2026-12-16",
+  "source": "library",
   "seen": "2026-12-16"
  },
  "facebookresearch/loopmap": {
@@ -4039,6 +4039,11 @@
   "source": "clickhouse",
   "seen": "2026-12-16"
  },
+ "geohot0199/JEPA": {
+  "added": "2026-12-16",
+  "source": "library",
+  "seen": "2026-12-16"
+ },
  "gepa-ai/gepa": {
   "added": "2026-11-26",
   "source": "seed",
@@ -4107,7 +4112,7 @@
  "gogoymh/ontology-anything": {
   "added": "2026-12-13",
   "source": "library",
-  "seen": "2026-12-13"
+  "seen": "2026-12-16"
  },
  "gokayfem/glsl-studies": {
   "added": "2026-11-30",
@@ -4494,11 +4499,6 @@
   "source": "seed",
   "seen": "2026-12-16"
  },
- "iceboerg00/larp-amd": {
-  "added": "2026-12-07",
-  "source": "clickhouse",
-  "seen": "2026-12-13"
- },
  "icodehq/icode-dive": {
   "added": "2026-12-16",
   "source": "library",
@@ -4729,6 +4729,11 @@
   "source": "clickhouse",
   "seen": "2026-12-13"
  },
+ "juspay/hyperswitch": {
+  "added": "2026-12-16",
+  "source": "clickhouse",
+  "seen": "2026-12-16"
+ },
  "justxor/claude-code-pro-course": {
   "added": "2026-11-26",
   "source": "seed",
@@ -4927,7 +4932,7 @@
  "laoma528/awesome-zhuiju-free": {
   "added": "2026-11-30",
   "source": "clickhouse",
-  "seen": "2026-12-04"
+  "seen": "2026-12-16"
  },
  "larashero3-dotcom/lieflat-charts": {
   "added": "2026-11-26",
@@ -5078,11 +5083,6 @@
   "added": "2026-11-14",
   "source": "seed",
   "seen": "2026-11-26"
- },
- "lobomfz/VIctory-xmem": {
-  "added": "2026-12-03",
-  "source": "library",
-  "seen": "2026-12-08"
  },
  "localsend/localsend": {
   "added": "2026-11-26",
@@ -5327,7 +5327,7 @@
  "michaelheina/threejs-cinematic-skill-for-agents": {
   "added": "2026-12-10",
   "source": "library",
-  "seen": "2026-12-10"
+  "seen": "2026-12-16"
  },
  "microsoft/AI-For-Beginners": {
   "added": "2026-11-06",
@@ -5747,7 +5747,7 @@
  "nvdriver/nvdriver-windows": {
   "added": "2026-12-07",
   "source": "library",
-  "seen": "2026-12-14"
+  "seen": "2026-12-16"
  },
  "nyosegawa/irodori-cpu": {
   "added": "2026-12-16",
@@ -5883,6 +5883,11 @@
   "added": "2026-12-05",
   "source": "library",
   "seen": "2026-12-13"
+ },
+ "openai/plugins": {
+  "added": "2026-12-16",
+  "source": "trending",
+  "seen": "2026-12-16"
  },
  "openai/skills": {
   "added": "2026-11-26",
@@ -6189,11 +6194,6 @@
   "source": "seed",
   "seen": "2026-12-16"
  },
- "readmet3xt-lab/foxhound": {
-  "added": "2026-12-07",
-  "source": "clickhouse",
-  "seen": "2026-12-08"
- },
  "realcodebear/saltline-fable-5.2": {
   "added": "2026-11-14",
   "source": "seed",
@@ -6273,11 +6273,6 @@
   "added": "2026-12-08",
   "source": "library",
   "seen": "2026-12-14"
- },
- "rodelsverse1973/path-of-exile-2-shardlens-overlay": {
-  "added": "2026-12-10",
-  "source": "library",
-  "seen": "2026-12-16"
  },
  "rohitg00/ai-engineering-from-scratch": {
   "added": "2026-11-06",
@@ -7083,11 +7078,6 @@
   "added": "2026-11-30",
   "source": "clickhouse",
   "seen": "2026-12-16"
- },
- "tyr0nsur/Darner": {
-  "added": "2026-12-06",
-  "source": "clickhouse",
-  "seen": "2026-12-09"
  },
  "tzachbon/smart-ralph": {
   "added": "2026-11-26",
