@@ -47,7 +47,7 @@
  "23blocks-OS/ai-maestro": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "2dust/v2rayN": {
   "added": "2026-11-06",
@@ -67,7 +67,7 @@
  "51bodila/101-percent-of-astra-6.3": {
   "added": "2026-12-18",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "51bodila/Gemini-TradingAgents": {
   "added": "2026-11-29",
@@ -77,7 +77,7 @@
  "51bodila/all-uncensored-ai": {
   "added": "2026-12-11",
   "source": "clickhouse",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "51bodila/awesome-chatgpt-trading": {
   "added": "2026-12-12",
@@ -97,7 +97,7 @@
  "521xueweihan/HelloGitHub": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "666ghj/MiroFish": {
   "added": "2026-11-28",
@@ -107,12 +107,12 @@
  "996icu/996.ICU": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "A7s-AI/a7s-builder": {
   "added": "2026-12-19",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "ACDevkit/Kerosene": {
   "added": "2026-12-09",
@@ -122,7 +122,7 @@
  "ACE-Music/ACE-Music-V1-Flash": {
   "added": "2026-12-12",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "AFK-surf/xnulinux": {
   "added": "2026-11-23",
@@ -152,7 +152,7 @@
  "AUTOMATIC1111/stable-diffusion-webui": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "AabyssZG/NemesIIS-CVE-2026-142748": {
   "added": "2026-12-12",
@@ -197,22 +197,22 @@
  "Agents365-ai/drawio-skill": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "AgnesAI-Labs/agnes-harness": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "AgriciDaniel/claude-ads": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "AgriciDaniel/claude-obsidian": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "AgriciDaniel/claude-seo": {
   "added": "2026-11-26",
@@ -232,12 +232,12 @@
  "AirsupHQ/factory-skill": {
   "added": "2026-12-16",
   "source": "skills",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "AirsupHQ/machine-skill": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Albert-Weasker/niubigeo": {
   "added": "2026-11-06",
@@ -252,12 +252,12 @@
  "AlexsJones/llmfit": {
   "added": "2026-12-19",
   "source": "clickhouse",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Alishahryar1/free-claude-code": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "AllenWalkerED/nier-reincarnation-pc": {
   "added": "2026-11-29",
@@ -267,7 +267,7 @@
  "AlpacaLabsLLC/skills-for-architects": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Amanshakya-code/BitsLogicReelAutomation": {
   "added": "2026-12-06",
@@ -292,12 +292,12 @@
  "Appllama/appllama-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Ar9av/obsidian-wiki": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Archivelyafill/ludusavi-Enhanced": {
   "added": "2026-12-11",
@@ -317,7 +317,7 @@
  "Arekejoker/qwen21-nsfw-pose-skill": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Arekejoker/sprite-turntable": {
   "added": "2026-11-29",
@@ -337,17 +337,22 @@
  "AstrBotDevs/AstrBot": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Asymptote-Labs/agent-beacon": {
   "added": "2026-12-09",
   "source": "trending",
   "seen": "2026-12-09"
  },
+ "AtomicBot-ai/Atomic-Chat": {
+  "added": "2026-12-20",
+  "source": "clickhouse",
+  "seen": "2026-12-20"
+ },
  "AustinZ21/cinematic-skills": {
   "added": "2026-12-12",
   "source": "skills",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "AvalancheTurkey/Claude-BugHunter-Lite": {
   "added": "2026-12-07",
@@ -367,7 +372,7 @@
  "BaaRai/ARTEX": {
   "added": "2026-11-18",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Bai-2008/Hassle-Kam-CN": {
   "added": "2026-12-18",
@@ -377,7 +382,7 @@
  "BaratiLab/mechanical-engineering-skills": {
   "added": "2026-12-08",
   "source": "skills",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "BarrierPupa58/Upscayl": {
   "added": "2026-12-06",
@@ -392,12 +397,12 @@
  "Bayusite284/8dio-lacrimosa-choirs": {
   "added": "2026-12-19",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "BehiSecc/awesome-claude-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "BigPizzaV3/ClaudeMom": {
   "added": "2026-11-17",
@@ -417,12 +422,17 @@
  "BitterSecurity/Decepticon": {
   "added": "2026-12-08",
   "source": "clickhouse",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "BlendEgretJudge/PClabs": {
   "added": "2026-11-29",
   "source": "library",
   "seen": "2026-11-29"
+ },
+ "Bndrwe/bob": {
+  "added": "2026-12-20",
+  "source": "library",
+  "seen": "2026-12-20"
  },
  "BraDeep-AI/AI-HotStuff": {
   "added": "2026-12-16",
@@ -432,12 +442,12 @@
  "BrianRWagner/ai-marketing-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "BuilderIO/skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Butlergerald04/eastwest-ministry-of-rock-2": {
   "added": "2026-12-19",
@@ -449,6 +459,11 @@
   "source": "library",
   "seen": "2026-12-06"
  },
+ "CarlRoberts19/soundiron-venus-symphonic-women-s-choir": {
+  "added": "2026-12-20",
+  "source": "library",
+  "seen": "2026-12-20"
+ },
  "Carm1ne6/quant-strategies": {
   "added": "2026-12-17",
   "source": "library",
@@ -457,7 +472,7 @@
  "Chalarangelo/30-seconds-of-code": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "CharlieDreemur/Anyone3D": {
   "added": "2026-12-18",
@@ -472,7 +487,7 @@
  "CherryHQ/cherry-studio": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "ChiefGyk3D/Clouds-Against-Humanity": {
   "added": "2026-11-26",
@@ -483,6 +498,11 @@
   "added": "2026-11-29",
   "source": "library",
   "seen": "2026-11-30"
+ },
+ "Christinegunes/magix-spectralayers-pro-11": {
+  "added": "2026-12-20",
+  "source": "library",
+  "seen": "2026-12-20"
  },
  "ChromeDevTools/chrome-devtools-mcp": {
   "added": "2026-11-18",
@@ -497,7 +517,7 @@
  "Cindyzhan1/domain-aware-product-research-skill": {
   "added": "2026-11-30",
   "source": "skills",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Clash-Projects/LastWave-Desktop": {
   "added": "2026-12-16",
@@ -507,22 +527,22 @@
  "Clash-Projects/LastWave-Native": {
   "added": "2026-12-13",
   "source": "clickhouse",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Claude-Guardian/Claude-Guardian": {
   "added": "2026-12-03",
   "source": "skills",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "ClickHouse/ClickHouse": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Clipwing/skills": {
   "added": "2026-12-08",
   "source": "skills",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "CloakHQ/CloakBrowser": {
   "added": "2026-11-30",
@@ -532,7 +552,7 @@
  "CloudAI-X/threejs-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "CocoSgt/riemann-hypothesis-lean": {
   "added": "2026-11-21",
@@ -544,30 +564,35 @@
   "source": "seed",
   "seen": "2026-11-26"
  },
+ "Codjua59/vmix-hd": {
+  "added": "2026-12-20",
+  "source": "library",
+  "seen": "2026-12-20"
+ },
  "Comfy-Org/ComfyUI": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "ComposioHQ/awesome-claude-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "ComputerUseAgent/AutoCua": {
   "added": "2026-12-18",
   "source": "clickhouse",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "ConardLi/garden-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "CopilotKit/CopilotKit": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "CopilotKit/OpenBot": {
   "added": "2026-11-06",
@@ -584,6 +609,11 @@
   "source": "seed",
   "seen": "2026-12-04"
  },
+ "Corisl32/avid-pro-tools-sibelius-ultimate": {
+  "added": "2026-12-20",
+  "source": "library",
+  "seen": "2026-12-20"
+ },
  "Covex-Code/covex-neuron": {
   "added": "2026-12-09",
   "source": "library",
@@ -592,7 +622,7 @@
  "CyC2018/CS-Notes": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "CzzzzzzJ/mdldm-maitian": {
   "added": "2026-11-17",
@@ -602,12 +632,12 @@
  "D4Vinci/Scrapling": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "DEEIX-AI/Winc": {
   "added": "2026-12-08",
   "source": "clickhouse",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "DEEIX-AI/cpui": {
   "added": "2026-12-03",
@@ -622,12 +652,12 @@
  "Daniel-dutta/topaz-jpeg-to-raw-ai": {
   "added": "2026-12-19",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "DanielOu1208/stardive": {
   "added": "2026-12-18",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Danil0v3s/ui-catalogue": {
   "added": "2026-12-03",
@@ -642,17 +672,22 @@
  "DayuanJiang/next-ai-draw-io": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "DeadInternetStudios/100x-engineer-skill": {
   "added": "2026-11-28",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "DeepNeuron/open-recursion": {
   "added": "2026-12-14",
   "source": "library",
   "seen": "2026-12-16"
+ },
+ "Deepcorehawk/bitwig-studio-5-3": {
+  "added": "2026-12-20",
+  "source": "library",
+  "seen": "2026-12-20"
  },
  "Developing-Gamer/agent-sim": {
   "added": "2026-11-24",
@@ -662,7 +697,7 @@
  "Devin-AXIS/iPolloWork": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Dgkncn/antigravity-breakarmor": {
   "added": "2026-12-13",
@@ -677,17 +712,17 @@
  "DietrichGebert/ponytail": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "DigitalPlatDev/FreeDomain": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Dimillian/Skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "DimitriFourny/vibeOS": {
   "added": "2026-12-05",
@@ -697,7 +732,7 @@
  "Dokploy/dokploy": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "DominikScholz/walzer": {
   "added": "2026-12-09",
@@ -717,17 +752,22 @@
  "DozenTwelve/Papermorph": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "DrCintas/quantum-safe": {
   "added": "2026-12-08",
   "source": "library",
   "seen": "2026-12-12"
  },
+ "Dreamulworship/Lossless-Scaling-2026": {
+  "added": "2026-12-20",
+  "source": "library",
+  "seen": "2026-12-20"
+ },
  "Droid-Deck/DroidDeck": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "DuarteSantos8/openGym": {
   "added": "2026-11-26",
@@ -742,12 +782,12 @@
  "EL4CTEO/blender-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "EL4CTEO/fast-anything": {
   "added": "2026-11-22",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "EL4CTEO/rust-blender-mcp": {
   "added": "2026-12-07",
@@ -767,12 +807,12 @@
  "Ebony-Vinyl/dsh-our-free-model": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "EbookFoundation/free-programming-books": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "EchoStretch/kstuff-ng": {
   "added": "2026-12-03",
@@ -792,12 +832,12 @@
  "EricJujianZou/rederive": {
   "added": "2026-12-04",
   "source": "skills",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "EschatiaLabs/localdive": {
   "added": "2026-12-17",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "EunChae1110/mmforge-platform": {
   "added": "2026-11-20",
@@ -807,12 +847,12 @@
  "Exploit-Garbage/Plumb": {
   "added": "2026-12-14",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Eynnzerr/TelemetryCleaner": {
   "added": "2026-11-15",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "FONSmartChain/fsc-signet": {
   "added": "2026-12-14",
@@ -842,12 +882,12 @@
  "Fei-Craft/DS-Bot": {
   "added": "2026-11-24",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Fission-AI/OpenSpec": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Flagsmith/flagsmith": {
   "added": "2026-11-26",
@@ -899,15 +939,10 @@
   "source": "clickhouse",
   "seen": "2026-12-11"
  },
- "GTA-6-PC-Version-Port/.github": {
-  "added": "2026-12-19",
-  "source": "library",
-  "seen": "2026-12-19"
- },
  "Gathin23/cleanyourtv": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "GenSZZ/kun_zai_tuan_li": {
   "added": "2026-11-29",
@@ -917,12 +952,12 @@
  "Gentleman-Programming/gentle-ai": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Genymobile/scrcpy": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "GiroCrab/GiroCrab": {
   "added": "2026-11-14",
@@ -932,7 +967,7 @@
  "GitHubDaily/GitHubDaily": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Gloridust/WowType": {
   "added": "2026-11-13",
@@ -962,17 +997,17 @@
  "Gradiated/grad": {
   "added": "2026-12-19",
   "source": "clickhouse",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Graphify-Labs/graphify": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "HKUDS/CLI-Anything": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "HKUDS/DeepTutor": {
   "added": "2026-11-26",
@@ -982,12 +1017,12 @@
  "HKUDS/Game-Anything": {
   "added": "2026-12-07",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "HKUSTDial/Supervisor-Skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "HRuiCcc/RuiC-MusicDock": {
   "added": "2026-12-12",
@@ -1007,7 +1042,7 @@
  "Hack-with-Github/Awesome-Hacking": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "HamRadioDude/NanoVNA-DipStick": {
   "added": "2026-12-12",
@@ -1022,7 +1057,7 @@
  "Haruhi764/OmniCAD-Skill": {
   "added": "2026-11-29",
   "source": "skills",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "HasanWeb03/gaea-2-indie": {
   "added": "2026-12-19",
@@ -1037,7 +1072,7 @@
  "HeyPuter/everything": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "HiDream-ai/API-World": {
   "added": "2026-12-18",
@@ -1047,7 +1082,7 @@
  "High-old-link/clip-studio-tabmate": {
   "added": "2026-12-19",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Hill-rain8674/pixel-fx-designer": {
   "added": "2026-12-19",
@@ -1057,12 +1092,12 @@
  "Hisn00w/ASu-skills": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Hithink-Tech-Org/Financial-API": {
   "added": "2026-12-17",
   "source": "clickhouse",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "HolyArrs/HolyArrs": {
   "added": "2026-11-13",
@@ -1077,7 +1112,7 @@
  "Hut-hzf/ung220z-tool": {
   "added": "2026-11-18",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "HybridRobotics/supermimic": {
   "added": "2026-11-13",
@@ -1092,7 +1127,7 @@
  "IA-pour-adultes/ai-best-video-tool": {
   "added": "2026-12-18",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "INK-Q/agy-fast": {
   "added": "2026-11-23",
@@ -1102,12 +1137,12 @@
  "IdentityCop/car-negotiation-skill": {
   "added": "2026-12-16",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Ikaleio/dubias": {
   "added": "2026-12-17",
   "source": "clickhouse",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Illson/RustText": {
   "added": "2026-11-18",
@@ -1117,17 +1152,17 @@
  "Illyism/seo-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Imbad0202/academic-research-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Imbad0202/academic-research-skills-codex": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Immortal-Protocols/lastbook": {
   "added": "2026-11-17",
@@ -1147,7 +1182,7 @@
  "Intelfy-Co/virality-skills": {
   "added": "2026-12-14",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "ItsNotRexed/Hookshot": {
   "added": "2026-11-23",
@@ -1157,7 +1192,7 @@
  "JCodesMore/ai-website-cloner-template": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "JDhruv14/line-art-animation": {
   "added": "2026-11-13",
@@ -1172,27 +1207,27 @@
  "Jakeschincariol/arena-skill": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Jakeschincariol/chatgpt-youtube-agent-skill": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Jakeschincariol/console-skill": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Jakeschincariol/day-trader-skill": {
   "added": "2026-11-09",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Jakeschincariol/founder-skill": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Jakeschincariol/instagram-agent-skill": {
   "added": "2026-11-14",
@@ -1202,27 +1237,27 @@
  "Jakeschincariol/linkedin-agent-skill": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Jakeschincariol/replica-skill": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Jakeschincariol/seed-skill": {
   "added": "2026-11-29",
   "source": "skills",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Jakeschincariol/trader-skill": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Jakeschincariol/youtube-agent-skill": {
   "added": "2026-11-20",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Jaksenc/icon-design": {
   "added": "2026-12-11",
@@ -1237,17 +1272,17 @@
  "JayPokale/Chisle": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "JayantDevkar/claude-code-karma": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Jeffallan/claude-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "JenkinWoo/sheeridVerify": {
   "added": "2026-11-13",
@@ -1257,7 +1292,7 @@
  "JetBrains/thinkrail": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "JiaFeiMiao-K-Cat/DiscImageStudio": {
   "added": "2026-11-06",
@@ -1267,17 +1302,27 @@
  "JimLiu/baoyu-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
+ },
+ "JoasASantos/Offensive-Security-AI-Models": {
+  "added": "2026-12-20",
+  "source": "clickhouse",
+  "seen": "2026-12-20"
  },
  "Joker-chichi/claude-mv-skill": {
   "added": "2026-12-05",
   "source": "skills",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Jonnyhlkw/muse-xkit": {
   "added": "2026-12-12",
   "source": "library",
   "seen": "2026-12-17"
+ },
+ "Joshi-polina/arturia-efx-motions": {
+  "added": "2026-12-20",
+  "source": "library",
+  "seen": "2026-12-20"
  },
  "JourniOne-ai/JourniOne-Planning-Skills": {
   "added": "2026-11-26",
@@ -1287,17 +1332,17 @@
  "JuliusBrussee/caveman": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "JuneYaooo/gpt-image2-ppt-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "JuneYaooo/nihaisha-nishi-tcm": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "JuneYaooo/rea-toon": {
   "added": "2026-11-21",
@@ -1307,32 +1352,32 @@
  "JuneYaooo/rea-video": {
   "added": "2026-11-11",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "JuneYaooo/social-account-doctor": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "JuneYaooo/teacher-to-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "JustVugg/colibri": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "K-Dense-AI/scientific-agent-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "KKKKhazix/AIHOT": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "KKKKhazix/agent-autoloop": {
   "added": "2026-12-03",
@@ -1342,7 +1387,7 @@
  "KKKKhazix/khazix-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Keel62155/Classy": {
   "added": "2026-11-29",
@@ -1367,12 +1412,12 @@
  "KeygraphHQ/shannon": {
   "added": "2026-12-17",
   "source": "clickhouse",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "KhairallahA/awesome-free-ai": {
   "added": "2026-12-19",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Kianuni/Camlo": {
   "added": "2026-11-21",
@@ -1392,27 +1437,32 @@
  "KnifeLemon/Filee": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
+ },
+ "Knight761/smallworld-gis-deployment-pipeline": {
+  "added": "2026-12-20",
+  "source": "clickhouse",
+  "seen": "2026-12-20"
  },
  "KnowifyLab/Understand-Anything": {
   "added": "2026-12-16",
   "source": "skills",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Koimsurai/Arke": {
   "added": "2026-11-30",
   "source": "clickhouse",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Kong/kong": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "LAION-AI/Open-Assistant": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "LAP87/OpenDJI": {
   "added": "2026-12-09",
@@ -1422,7 +1472,7 @@
  "LMIXR/CV_Deployment_skill": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "LNPANDY/HGhub-MacOS-iOS-Version": {
   "added": "2026-11-14",
@@ -1432,7 +1482,7 @@
  "LNPANDY/NX2Apple": {
   "added": "2026-11-12",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "LUC4N3X/Levyra-deepsound": {
   "added": "2026-11-28",
@@ -1442,37 +1492,47 @@
  "LadybirdBrowser/ladybird": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Lappercn/tender-master": {
   "added": "2026-11-29",
   "source": "library",
   "seen": "2026-11-29"
  },
+ "Laur403/ujam-virtual-bassist-rowdy-2": {
+  "added": "2026-12-20",
+  "source": "library",
+  "seen": "2026-12-20"
+ },
+ "Leafbranchcore1991/native-instruments-supercharger-gt": {
+  "added": "2026-12-20",
+  "source": "library",
+  "seen": "2026-12-20"
+ },
  "Lee-xeo/Claude-Cage": {
   "added": "2026-11-19",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "LemonFace0309/charles-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Lemxy/WinRust": {
   "added": "2026-11-20",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Leonxlnx/cinetic": {
   "added": "2026-12-17",
   "source": "skills",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Leonxlnx/taste-skill": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Leonxlnx/watershed": {
   "added": "2026-12-16",
@@ -1482,12 +1542,12 @@
  "LewisOrton/tailremote": {
   "added": "2026-12-08",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "LibreChat-AI/LibreChat": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "LibreSpark/LibreTV": {
   "added": "2026-12-06",
@@ -1509,6 +1569,11 @@
   "source": "library",
   "seen": "2026-12-06"
  },
+ "Limaramon/reason-studios-reason": {
+  "added": "2026-12-20",
+  "source": "library",
+  "seen": "2026-12-20"
+ },
  "Linus-Ma/CryptoPerpML": {
   "added": "2026-12-18",
   "source": "library",
@@ -1527,7 +1592,7 @@
  "LukasNiessen/terrashark": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "LumiMod/Luminol": {
   "added": "2026-12-06",
@@ -1542,7 +1607,7 @@
  "Lunarion31/Sweep": {
   "added": "2026-12-14",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "MSNightmare/FastUnlock": {
   "added": "2026-11-20",
@@ -1557,7 +1622,7 @@
  "MURAD135/AgeBloom": {
   "added": "2026-12-19",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "MZULALI/xj-scanner": {
   "added": "2026-11-14",
@@ -1567,7 +1632,7 @@
  "Mahanaicoach/google-maps-scraper-kit": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Mak5er/AirCard": {
   "added": "2026-11-06",
@@ -1577,22 +1642,22 @@
  "Master-cai/Research-Paper-Writing-Skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Melvynx/video-agent-skills": {
   "added": "2026-12-11",
   "source": "skills",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "MemPalace/mempalace": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "MengTo/Skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "MengTo/threeui": {
   "added": "2026-11-06",
@@ -1612,7 +1677,7 @@
  "Minglink/dsh-infinite-gen-n": {
   "added": "2026-12-17",
   "source": "clickhouse",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "MiniMax-AI/MFlashKV": {
   "added": "2026-12-07",
@@ -1637,12 +1702,12 @@
  "MiniMax-AI/skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Minireel/HGhub": {
   "added": "2026-11-10",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "MisaZhu/ewokos": {
   "added": "2026-12-06",
@@ -1662,22 +1727,22 @@
  "Moh4696/cinematic-skill": {
   "added": "2026-11-14",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Moh4696/inkworks-skill": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Moh4696/open-3d-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Motionsites-AI/claude-skill": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "MoyerZhang-Claude/link-downloader": {
   "added": "2026-12-17",
@@ -1687,12 +1752,12 @@
  "MrBongoC/ai-iso-skill": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "N-tongxue/norman-skill": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "NJUAgent/Research-Starter-Kit": {
   "added": "2026-11-06",
@@ -1702,22 +1767,22 @@
  "NVIDIA/SkillSpector": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "NVIDIA/auto-ontology": {
   "added": "2026-11-13",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "NVIDIA/skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "NVlabs/nanolize": {
   "added": "2026-12-08",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "NandhaKishorM/laya": {
   "added": "2026-11-06",
@@ -1727,7 +1792,7 @@
  "Natively-AI-assistant/natively-cluely-ai-assistant": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "NebuSec/ArtexPot": {
   "added": "2026-12-03",
@@ -1737,17 +1802,22 @@
  "NevaMind-AI/memU": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
+ },
+ "New-tree07/arturia-efx-refract": {
+  "added": "2026-12-20",
+  "source": "library",
+  "seen": "2026-12-20"
  },
  "NiazMorshed2007/reanimate": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Niko1221/Strata": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Noniv/abyssal-garden": {
   "added": "2026-11-15",
@@ -1757,42 +1827,47 @@
  "NousResearch/hermes-agent": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Nutlope/hallmark": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Nwflower/Reims-Go": {
   "added": "2026-11-30",
   "source": "library",
-  "seen": "2026-12-16"
+  "seen": "2026-12-20"
  },
  "O2eg/prompt-and-agent-engineering": {
   "added": "2026-12-14",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "ObsidianPacker/Stirling-PDF": {
   "added": "2026-12-06",
   "source": "library",
   "seen": "2026-12-07"
  },
+ "Okihu71/tracktion-waveform-13-free": {
+  "added": "2026-12-20",
+  "source": "library",
+  "seen": "2026-12-20"
+ },
  "Oldcircle/geo-sleuth": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "OneMoh/html-explainer": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "OpenMontageInc/OpenMontage": {
   "added": "2026-11-08",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "OpenSenseNova/SenseNova-Realita": {
   "added": "2026-12-16",
@@ -1802,17 +1877,17 @@
  "OpenSenseNova/SenseNova-Skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Orchestra-Research/AI-Research-SKILLs": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "OthmanAdi/planning-with-files": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "PIE-xu/WCDuoGlass": {
   "added": "2026-12-07",
@@ -1822,12 +1897,17 @@
  "Panniantong/Agent-Reach": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "PathOfBuildingCommunity/PathOfBuilding-PoE2": {
   "added": "2026-12-19",
   "source": "trending",
   "seen": "2026-12-19"
+ },
+ "Peoliveira5720/arturia-v-collection-11": {
+  "added": "2026-12-20",
+  "source": "library",
+  "seen": "2026-12-20"
  },
  "PierSocialAwaken/poker-rangedrill": {
   "added": "2026-12-06",
@@ -1847,12 +1927,17 @@
  "PopostAI/popost": {
   "added": "2026-12-17",
   "source": "clickhouse",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "PramaLLC/BEN3": {
   "added": "2026-12-07",
   "source": "library",
   "seen": "2026-12-08"
+ },
+ "PramodChavez6/soundiron-emotional-piano": {
+  "added": "2026-12-20",
+  "source": "library",
+  "seen": "2026-12-20"
  },
  "Predidit/Kazumi": {
   "added": "2026-11-26",
@@ -1867,7 +1952,7 @@
  "Prithvi-Web/cinematic-city-blender": {
   "added": "2026-12-18",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "PrivateInverter/ComfyUI": {
   "added": "2026-12-06",
@@ -1882,12 +1967,12 @@
  "PurpleDoubleD/locally-uncensored": {
   "added": "2026-12-09",
   "source": "clickhouse",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "QingYunA/answer-me-with-html": {
   "added": "2026-11-11",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "QwenAudio/Qwen-Audio-Jev": {
   "added": "2026-12-06",
@@ -1912,7 +1997,7 @@
  "RMvdesi/obsidian-prism": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "RParagon/Launcher-do-rafa": {
   "added": "2026-12-03",
@@ -1922,7 +2007,7 @@
  "RSSNext/Folo": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "RX-003/g1-multiline-research": {
   "added": "2026-12-04",
@@ -1932,7 +2017,7 @@
  "RadhaHu/magix-samplitude-pro-x8-suite": {
   "added": "2026-12-19",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Raphire/Win11Debloat": {
   "added": "2026-12-09",
@@ -1942,7 +2027,7 @@
  "Ray-lea/Argus": {
   "added": "2026-12-06",
   "source": "clickhouse",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Reukix/Reloc": {
   "added": "2026-11-27",
@@ -1952,12 +2037,12 @@
  "Rieranthony/product-film-skill": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "RinDig/icm-architect": {
   "added": "2026-12-06",
   "source": "clickhouse",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "RitOnchain/awesome-claude-certifications": {
   "added": "2026-12-17",
@@ -1977,7 +2062,7 @@
  "RitOnchain/awesome-free-fable": {
   "added": "2026-12-16",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Robbyant/lingbot-map-v2": {
   "added": "2026-11-29",
@@ -1997,12 +2082,12 @@
  "RoutineMiku/apkstart": {
   "added": "2026-11-17",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Rover1218/PixelPerch": {
   "added": "2026-12-11",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "RyoShiori/RecognizeMe": {
   "added": "2026-12-06",
@@ -2012,12 +2097,12 @@
  "Ryze-AI-Adgent/marketing-engineering-skills": {
   "added": "2026-12-04",
   "source": "skills",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Ryze-AI-Adgent/open-seo-mcp-claude-skills": {
   "added": "2026-12-04",
   "source": "skills",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "SakanaAI/SakanaCode": {
   "added": "2026-12-17",
@@ -2027,7 +2112,7 @@
  "SamG-Coder/ProcThreeTree": {
   "added": "2026-12-13",
   "source": "library",
-  "seen": "2026-12-18"
+  "seen": "2026-12-20"
  },
  "SandBar-developer/VIctory-SandBar": {
   "added": "2026-12-04",
@@ -2042,12 +2127,12 @@
  "ScrapeCreators/social-media-research-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Send-from-my-Claude/AI-book": {
   "added": "2026-12-18",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "ShintoKosei/Opusetta": {
   "added": "2026-12-13",
@@ -2057,17 +2142,17 @@
  "Shubhamsaboo/awesome-llm-apps": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Significant-Gravitas/AutoGPT": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "SillyTavern/SillyTavern": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "SilverFeit/StikSound": {
   "added": "2026-11-29",
@@ -2082,22 +2167,22 @@
  "SirilLM/siri-llm": {
   "added": "2026-12-17",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Sleepy-Avacado/FigGenie-paper-diagram-skill": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "SnailSploit/Claude-Red": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Snailclimb/JavaGuide": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Spymcconnector/hyperframes-studio-plus": {
   "added": "2026-12-06",
@@ -2117,7 +2202,7 @@
  "StarKnightt/world-taste": {
   "added": "2026-12-16",
   "source": "skills",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Steelman-Labs/dexter": {
   "added": "2026-12-16",
@@ -2132,7 +2217,7 @@
  "StewdioAI/stewdio-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "StormBrawlerSack/legwork-osint-ai-investigator": {
   "added": "2026-11-17",
@@ -2144,15 +2229,20 @@
   "source": "seed",
   "seen": "2026-11-30"
  },
- "Swordpdf/ps5-mvfg": {
+ "Swordpdf/ps5-fgng": {
   "added": "2026-12-03",
   "source": "library",
   "seen": "2026-12-06"
  },
+ "SyncDeploySea/toontrack-rock-foundry-sdx": {
+  "added": "2026-12-20",
+  "source": "library",
+  "seen": "2026-12-20"
+ },
  "SyphoDev-yt/roblox-ai-skills": {
   "added": "2026-12-07",
   "source": "skills",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "THU-MAIC/OpenMAIC": {
   "added": "2026-12-11",
@@ -2177,7 +2267,7 @@
  "TauricResearch/TradingAgents": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "TeacherPinpoint/LocalSend": {
   "added": "2026-12-06",
@@ -2197,12 +2287,17 @@
  "Tencent/WeKnora": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "TensaikunYT/Videohub": {
   "added": "2026-11-16",
   "source": "seed",
   "seen": "2026-11-26"
+ },
+ "TestingSpecialist999/Global-AI-API-Gateway-Rankings": {
+  "added": "2026-12-20",
+  "source": "library",
+  "seen": "2026-12-20"
  },
  "Th0rgal/satmux": {
   "added": "2026-11-13",
@@ -2212,12 +2307,12 @@
  "The-Vibe-Company/quivr": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "TheAlgorithms/Python": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "ThinkOffApp/tensorfold-iphone": {
   "added": "2026-12-12",
@@ -2232,7 +2327,7 @@
  "TiElixir/blender-anything": {
   "added": "2026-12-17",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "TomorrowX6/AliceHub": {
   "added": "2026-12-07",
@@ -2287,7 +2382,7 @@
  "TubeLabHQ/youtube-research-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "TurquoiseConsultant/GitHub-Copilot-app": {
   "added": "2026-11-15",
@@ -2317,12 +2412,12 @@
  "UnderleveledBuilder/awesome-short-drama-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "UnderleveledBuilder/awesome-social-media-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "VGLALALA/vodka-rdna": {
   "added": "2026-12-14",
@@ -2337,12 +2432,12 @@
  "VUILabsAI/Luna-Translator": {
   "added": "2026-11-29",
   "source": "clickhouse",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Valen-Team/open-skydive": {
   "added": "2026-12-18",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "ValidatorStack/solana-vigil": {
   "added": "2026-11-14",
@@ -2352,12 +2447,12 @@
  "VaneAi888/vane-gpt-image-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "VectifyAI/PageIndex": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "VictorTaelin/OptMem": {
   "added": "2026-12-16",
@@ -2367,7 +2462,7 @@
  "VikashLoomba/copilot-mcp": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "VillageExecutive/ultra-edit": {
   "added": "2026-11-14",
@@ -2377,7 +2472,7 @@
  "Vincentwei1021/video-shotcraft": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Violetnyudress/Gemini-Config-Checker-": {
   "added": "2026-11-16",
@@ -2402,17 +2497,17 @@
  "VoltAgent/awesome-design-md": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "VoltAgent/awesome-openclaw-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "VoltAgent/claude-code-skills": {
   "added": "2026-12-13",
   "source": "skills",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "VortexHostFeel/Gemini-Config-Checker-": {
   "added": "2026-11-16",
@@ -2437,17 +2532,17 @@
  "Web-lake/clo-enterprise-2026": {
   "added": "2026-12-19",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Weizhena/Deep-Research-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "WenyuChiou/awesome-agentic-ai-zh": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "WerewolfEmuHub/Gemini-Config-Checker-": {
   "added": "2026-11-16",
@@ -2467,12 +2562,17 @@
  "WhiteBr1ck/agy-powertools": {
   "added": "2026-11-27",
   "source": "clickhouse",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "WhiteTowerAI/ohmygame": {
   "added": "2026-11-26",
   "source": "seed",
   "seen": "2026-12-10"
+ },
+ "Wijaya-stanislav/tunecore-desktop": {
+  "added": "2026-12-20",
+  "source": "library",
+  "seen": "2026-12-20"
  },
  "WindGatorRise37/Gemini-Config-Checker-": {
   "added": "2026-11-16",
@@ -2482,7 +2582,7 @@
  "WindLabs66/vienna-symphonic-library-vienna-instruments-pro": {
   "added": "2026-12-19",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "WindowStaffGate11/Gemini-Config-Checker-": {
   "added": "2026-11-16",
@@ -2547,12 +2647,12 @@
  "YTruman/better-skill": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "YaoApp/yao": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "YellowLaborerMarket/Gemini-Config-Checker-": {
   "added": "2026-11-16",
@@ -2567,17 +2667,17 @@
  "Yuan1z0825/nature-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "ZSeven-W/craft-flow": {
   "added": "2026-12-17",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "Zagitta/gpu-unlock": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "ZhuLinsen/daily_stock_analysis": {
   "added": "2026-11-14",
@@ -2602,22 +2702,22 @@
  "a5c-ai/babysitter": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "aaif-goose/goose": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "abdiraimov-otabek/dashboard-design-skill": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "abhinavxd/libredesk": {
   "added": "2026-12-17",
   "source": "clickhouse",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "achun1107/xianyu-auto-listing": {
   "added": "2026-11-19",
@@ -2627,17 +2727,17 @@
  "addyosmani/agent-skills": {
   "added": "2026-11-15",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "addyosmani/web-quality-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "aden-hive/hive": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "adriadam10/mkw-recomp": {
   "added": "2026-11-13",
@@ -2647,7 +2747,7 @@
  "affaan-m/ECC": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "ag-ui-protocol/ag-ui": {
   "added": "2026-11-19",
@@ -2672,17 +2772,17 @@
  "agentskills/agentskills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "agiwhitelist/auteur": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "agno-agi/agno": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "agnogad/ohmyrust": {
   "added": "2026-12-08",
@@ -2692,97 +2792,102 @@
  "ahujasid/mcp-for-blender": {
   "added": "2026-11-15",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "ai-job-search-dev/ai-job-search": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "aicodedecode/awesome-muse-skills": {
   "added": "2026-12-10",
   "source": "skills",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "airbnb/javascript": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
+ },
+ "alamrayan626-coder/winzip-pro-utility": {
+  "added": "2026-12-20",
+  "source": "clickhouse",
+  "seen": "2026-12-20"
  },
  "alchaincyf/darwin-skill": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "alchaincyf/elon-musk-skill": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "alchaincyf/feynman-skill": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "alchaincyf/huashu-art-motion": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "alchaincyf/huashu-design": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "alchaincyf/huashu-excel": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "alchaincyf/huashu-mac-use": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "alchaincyf/huashu-md-html": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "alchaincyf/huashu-motion": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "alchaincyf/huashu-report": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "alchaincyf/huashu-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "alchaincyf/karpathy-skill": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "alchaincyf/munger-skill": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "alchaincyf/nuwa-skill": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "alchaincyf/steve-jobs-skill": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "alchaincyf/trump-skill": {
   "added": "2026-11-26",
@@ -2792,22 +2897,22 @@
  "alchaincyf/x-mentor-skill": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "alchaincyf/zhangxuefeng-skill": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "alesha-pro/llm.asm": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "alesha-pro/weird-silicon": {
   "added": "2026-12-19",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "alexeyw/lot-map": {
   "added": "2026-11-13",
@@ -2817,47 +2922,52 @@
  "alexgreensh/anidoodle": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "alexyc9381/court-skill": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "alexyc9381/hiring-panel-skill": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "alibaba/open-code-review": {
   "added": "2026-11-17",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "alibaba/zvec": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "alirezarezvani/claude-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
+ },
+ "allswebtech/hoprig": {
+  "added": "2026-12-20",
+  "source": "clickhouse",
+  "seen": "2026-12-20"
  },
  "alookai/alook": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "alpersamur3/asoft-ios-android": {
   "added": "2026-12-18",
   "source": "clickhouse",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "amElnagdy/delegate-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "amagine-ai/Amagine3D": {
   "added": "2026-11-06",
@@ -2877,7 +2987,7 @@
  "amosblomqvist/learnharness": {
   "added": "2026-11-08",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "ampdonortrolley/antimicrox-Enhanced": {
   "added": "2026-12-11",
@@ -2892,17 +3002,17 @@
  "anbeime/skill": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "anbianpatrick/AI-Manga-Girl-Generator": {
   "added": "2026-12-18",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "andreasbm/web-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "andrew-babo/muse4ai": {
   "added": "2026-12-10",
@@ -2917,7 +3027,7 @@
  "android/skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "andylizf/open-daytona": {
   "added": "2026-12-06",
@@ -2927,12 +3037,12 @@
  "anefzaoui/misterdownloadmanager": {
   "added": "2026-11-12",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "anhao/ai-pose-gallery-zh": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "anomalyco/baku": {
   "added": "2026-12-13",
@@ -2952,12 +3062,12 @@
  "anomalyco/opencode": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "anomalyco/rune": {
   "added": "2026-11-11",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "anomalyco/tear": {
   "added": "2026-12-11",
@@ -2967,22 +3077,22 @@
  "anshpay/simbox": {
   "added": "2026-12-11",
   "source": "clickhouse",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "antfu/skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "antfu/skills-pack": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "anthropics/claude-code": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "anthropics/claude-quickstarts": {
   "added": "2026-11-15",
@@ -2994,15 +3104,20 @@
   "source": "trending",
   "seen": "2026-12-09"
  },
+ "anthropics/knowledge-work-plugins": {
+  "added": "2026-12-20",
+  "source": "clickhouse",
+  "seen": "2026-12-20"
+ },
  "anthropics/rattle": {
   "added": "2026-12-19",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "anthropics/skills": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "antigravity-cn-community/Antigravity-Chinese-Localization": {
   "added": "2026-11-26",
@@ -3012,7 +3127,7 @@
  "antonbabenko/terraform-skill": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "antonpictures/youtube-punisher": {
   "added": "2026-11-29",
@@ -3042,7 +3157,7 @@
  "appariciojunior/video-editor-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "apple-aiml-research/ml-flito": {
   "added": "2026-12-19",
@@ -3062,17 +3177,22 @@
  "arjun988/blender-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
+ },
+ "arkadyteam/tracktion-hyperion": {
+  "added": "2026-12-20",
+  "source": "library",
+  "seen": "2026-12-20"
  },
  "arkanapatrick/AI-Waifu-Generator": {
   "added": "2026-12-18",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "aronhy/marketing-skill-hub": {
   "added": "2026-12-09",
   "source": "skills",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "aronhy/pibrowse": {
   "added": "2026-11-14",
@@ -3082,17 +3202,17 @@
  "artemnovitckii/claude-animation-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "arvindrk/extract-design-system": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "asgeirtj/system_prompts_leaks": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "atomsprout/vphone-windows": {
   "added": "2026-12-07",
@@ -3107,7 +3227,7 @@
  "avelino/awesome-go": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "avenoxai/hook-kutuphanesi": {
   "added": "2026-12-06",
@@ -3127,7 +3247,7 @@
  "awesome-selfhosted/awesome-selfhosted": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "awesomeguy2323/keep-warm": {
   "added": "2026-12-06",
@@ -3147,17 +3267,17 @@
  "ayghri/i-have-adhd": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "azakhary/humanoit": {
   "added": "2026-12-17",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "babysor/MockingBird": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "backnotprop/plannotator": {
   "added": "2026-11-19",
@@ -3167,7 +3287,7 @@
  "backnotprop/pstack": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "backtrue/thinkwithblack-skill": {
   "added": "2026-12-03",
@@ -3177,12 +3297,12 @@
  "baidu-netdisk/bdpan-storage": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "baidu/Unlimited-SVG": {
   "added": "2026-12-03",
   "source": "clickhouse",
-  "seen": "2026-12-13"
+  "seen": "2026-12-20"
  },
  "bea4dev/shoji-bar-4": {
   "added": "2026-11-14",
@@ -3192,7 +3312,7 @@
  "beautifulrem/forge-neo-remi": {
   "added": "2026-11-29",
   "source": "clickhouse",
-  "seen": "2026-12-18"
+  "seen": "2026-12-20"
  },
  "beautifulrem/tdl-next": {
   "added": "2026-11-29",
@@ -3202,17 +3322,22 @@
  "benjitaylor/skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "bergside/awesome-design-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "berkantay/gpucanvas": {
   "added": "2026-11-14",
   "source": "seed",
   "seen": "2026-11-26"
+ },
+ "best-deep-sand-402/topaz-gigapixel-ai-7": {
+  "added": "2026-12-20",
+  "source": "library",
+  "seen": "2026-12-20"
  },
  "bestfree06/otoy-octanerender-2025": {
   "added": "2026-12-19",
@@ -3222,7 +3347,7 @@
  "bharinosha/portfolio-analysis": {
   "added": "2026-12-16",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "bigedpauprof1983/commonvault": {
   "added": "2026-12-08",
@@ -3237,7 +3362,7 @@
  "bilalgursen/liquid-glass": {
   "added": "2026-12-08",
   "source": "clickhouse",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "bilawalsidhu/gods-eye-view": {
   "added": "2026-11-06",
@@ -3247,7 +3372,7 @@
  "billy-enrizky/openbrowser-ai": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "biolend83/tubehaus": {
   "added": "2026-12-03",
@@ -3262,17 +3387,22 @@
  "bitwize-music-studio/claude-ai-music-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
+ },
+ "blackdesign58/presonus-studio-one-7-artist": {
+  "added": "2026-12-20",
+  "source": "library",
+  "seen": "2026-12-20"
  },
  "blader/humanizer": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "blakeblackshear/frigate": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "blue0x1/EmuFive": {
   "added": "2026-11-14",
@@ -3282,7 +3412,12 @@
  "bmad-code-org/BMAD-METHOD": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
+ },
+ "bobbybell93/cyberlink-director-suite-365": {
+  "added": "2026-12-20",
+  "source": "library",
+  "seen": "2026-12-20"
  },
  "bohr109/cs329z-learning-notes": {
   "added": "2026-12-14",
@@ -3322,7 +3457,12 @@
  "boringmarketer/boring-marketing-skills": {
   "added": "2026-11-18",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
+ },
+ "borisbailey2004/bitwig-producer": {
+  "added": "2026-12-20",
+  "source": "library",
+  "seen": "2026-12-20"
  },
  "boykopovar/AnyPS5": {
   "added": "2026-11-26",
@@ -3357,12 +3497,12 @@
  "browser-act/skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "browser-use/browser-use": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "browser-use/jev-ultrafast": {
   "added": "2026-11-06",
@@ -3382,7 +3522,7 @@
  "brycewang-stanford/Auto-Empirical-Research-Skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "bubugx/lumo": {
   "added": "2026-12-14",
@@ -3412,7 +3552,7 @@
  "bytedance/deer-flow": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "c2g-dev/city2graph": {
   "added": "2026-12-03",
@@ -3422,7 +3562,7 @@
  "caldoai/skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "calfus-hackathon-ep26-h2/127.0.0.1": {
   "added": "2026-12-06",
@@ -3437,7 +3577,7 @@
  "career-ops-hq/career-ops": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "carnot-tech/jinba-consulting-pptx-skill": {
   "added": "2026-11-26",
@@ -3447,27 +3587,27 @@
  "caru-ini/stack-diagram": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "cathrynlavery/diagram-design": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "cayden970207/nb3-pixel-character-craft": {
   "added": "2026-12-14",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "cbrock84/headcount": {
   "added": "2026-11-28",
   "source": "skills",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "ccch1mneyyy/dsh-Go": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "ccch1mneyyy/dsh-TUI": {
   "added": "2026-11-06",
@@ -3487,7 +3627,7 @@
  "challmy/Sharkode": {
   "added": "2026-12-18",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "chanke17/KuroCat": {
   "added": "2026-11-25",
@@ -3497,17 +3637,17 @@
  "chaonengluo1999-prog/mmrt": {
   "added": "2026-12-13",
   "source": "clickhouse",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "charlie947/motion-graphics-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "charlie947/social-media-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "chasmlol/reflex2-framewarp-reshade": {
   "added": "2026-12-16",
@@ -3527,7 +3667,7 @@
  "chengyi-ai/cy-carousel-skill": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "chuanqisun/spaceship": {
   "added": "2026-11-18",
@@ -3537,12 +3677,12 @@
  "ciembor/agent-rules-books": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "citrolabs/ego-lite": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "cjpais/Handy": {
   "added": "2026-11-26",
@@ -3552,42 +3692,47 @@
  "clash-verge-rev/clash-verge-rev": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "clipy-recorder/clipy": {
   "added": "2026-11-29",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "cloudflare/security-audit-skill": {
   "added": "2026-11-13",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
+ },
+ "cloudleafscript04/output-rev-x-loops": {
+  "added": "2026-12-20",
+  "source": "library",
+  "seen": "2026-12-20"
  },
  "cloveric/claude-drawing-skill": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "code-yeongyu/oh-my-openagent": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "codeWithNitish01/OpenUltron": {
   "added": "2026-12-17",
   "source": "clickhouse",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "codeaashu/claude-code": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "codecrafters-io/build-your-own-x": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "colbymchenry/codegraph": {
   "added": "2026-11-27",
@@ -3597,12 +3742,12 @@
  "coldteadotai/abide": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "coldteadotai/pr-lens": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "composio-community/awesome-claude-plugins": {
   "added": "2026-11-26",
@@ -3612,17 +3757,17 @@
  "composio-community/awesome-codex-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "concord-net/FlClash": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "continuedev/continue": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "cookiy-ai/sell-sessions-skill": {
   "added": "2026-11-26",
@@ -3637,7 +3782,7 @@
  "coreyhaines31/marketingskills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "coytx/gora": {
   "added": "2026-12-06",
@@ -3657,12 +3802,12 @@
  "crewAIInc/crewAI": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "crispens/fanqiecli": {
   "added": "2026-12-17",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "crmne/spotifast": {
   "added": "2026-11-06",
@@ -3692,7 +3837,7 @@
  "cursor/plugins": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "cyb3rl00m/prune-debloater": {
   "added": "2026-11-24",
@@ -3702,7 +3847,7 @@
  "czlonkowski/n8n-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "d3xvn/pawn": {
   "added": "2026-12-08",
@@ -3712,17 +3857,17 @@
  "dabingfy-dot/solo-to-team-skills": {
   "added": "2026-11-13",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "danieldaeschle/rusty-teams": {
   "added": "2026-12-17",
   "source": "clickhouse",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "danielmiessler/Fabric": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "danielwh2/ply2d": {
   "added": "2026-11-22",
@@ -3742,12 +3887,12 @@
  "davepoon/buildwithclaude": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "davidondrej/skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "davidondrej/superbot": {
   "added": "2026-11-19",
@@ -3757,7 +3902,7 @@
  "davila7/claude-code-templates": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "dazacode/vilauncher": {
   "added": "2026-11-28",
@@ -3767,27 +3912,27 @@
  "dbeaver/dbeaver": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "deanpeters/Product-Manager-Skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "debpalash/VoiceStudio": {
   "added": "2026-12-09",
   "source": "clickhouse",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "decebals/claude-code-java": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "deepseek-ai/DeepInfer": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "deepseek-ai/chat-demo": {
   "added": "2026-11-14",
@@ -3797,12 +3942,12 @@
  "deepseek-ai/deepseek-harness": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "deepseek-ai/dsh-superagent-prototype": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "designfuchen/worldforge": {
   "added": "2026-11-14",
@@ -3837,7 +3982,7 @@
  "dimthink/PriceAI": {
   "added": "2026-12-19",
   "source": "clickhouse",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "dimzfrantic/Tele2Drive": {
   "added": "2026-12-16",
@@ -3867,27 +4012,27 @@
  "docling-project/docling": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "donnemartin/system-design-primer": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "doorlessai/explainer-video": {
   "added": "2026-12-12",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "doorlessai/stickman-video-director": {
   "added": "2026-12-14",
   "source": "skills",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "dotnet/skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "dqev/rustorizer": {
   "added": "2026-12-04",
@@ -3902,22 +4047,22 @@
  "dreammis/social-auto-upload": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "drost-ai/tinker-ai-skill": {
   "added": "2026-11-14",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "dryforge-ai/dryforge-plugin": {
   "added": "2026-11-29",
   "source": "skills",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "ds-kimi/keytremor": {
   "added": "2026-12-16",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "dsh-market/dsh-market": {
   "added": "2026-11-06",
@@ -3932,17 +4077,17 @@
  "duyunzhoudyz/dyz-gongwen-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "duyunzhoudyz/dyz-med-paper-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "earendil-works/pi": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "earthtojake/swingverse": {
   "added": "2026-12-16",
@@ -3952,7 +4097,7 @@
  "eclipse-theia/theia": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "eelbaz/Recursive-Self-Improving-Loopers": {
   "added": "2026-11-28",
@@ -3967,7 +4112,7 @@
  "egoist/mygo": {
   "added": "2026-11-16",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "egoist/tinytraffic": {
   "added": "2026-11-14",
@@ -3977,17 +4122,17 @@
  "eigent-ai/eigent": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "elayadesign/ai-design-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "elder-plinius/CL4R1T4S": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "electron/electron": {
   "added": "2026-11-06",
@@ -3997,7 +4142,7 @@
  "elementalsouls/Claude-BugHunter": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "elie222/rakazo": {
   "added": "2026-11-06",
@@ -4019,10 +4164,15 @@
   "source": "seed",
   "seen": "2026-12-08"
  },
+ "emberian/swarmholler": {
+  "added": "2026-12-20",
+  "source": "library",
+  "seen": "2026-12-20"
+ },
  "emilkowalski/skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "epoko77-ai/im-not-ai": {
   "added": "2026-11-26",
@@ -4037,12 +4187,12 @@
  "erick-hj010/vpngate-auto-sub": {
   "added": "2026-12-13",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "ericosiu/ai-marketing-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "erkamyaman/rea-games": {
   "added": "2026-11-28",
@@ -4052,7 +4202,7 @@
  "erkamyaman/rust-anything": {
   "added": "2026-11-18",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "erkamyaman/safe-anything": {
   "added": "2026-11-24",
@@ -4062,22 +4212,22 @@
  "erkamyaman/sleepytoken": {
   "added": "2026-12-09",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "erkamyaman/unslop-anything": {
   "added": "2026-12-03",
   "source": "clickhouse",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "erlansandi76/AI-Futa-Manhwa-Generator": {
   "added": "2026-12-18",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "ersinkoc/phonebox": {
   "added": "2026-11-14",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "eternity4719/HowToLiveBetter": {
   "added": "2026-11-06",
@@ -4092,7 +4242,7 @@
  "eternityspring/shuohao-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "ethanplusai/designtaste": {
   "added": "2026-12-09",
@@ -4102,7 +4252,7 @@
  "ethanplusai/sellbird": {
   "added": "2026-12-11",
   "source": "clickhouse",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "eunomia-bpf/ebpfos": {
   "added": "2026-12-06",
@@ -4112,32 +4262,32 @@
  "everyinfra/seo-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "excalidraw/excalidraw": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "experientiallabs/experiential": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "expo/skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "f/prompts.chat": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "facebookincubator/origami-oss": {
   "added": "2026-12-19",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "facebookresearch/code-proof": {
   "added": "2026-12-16",
@@ -4154,10 +4304,15 @@
   "source": "library",
   "seen": "2026-12-16"
  },
+ "fadiegorov1/tracktion-f-em": {
+  "added": "2026-12-20",
+  "source": "library",
+  "seen": "2026-12-20"
+ },
  "fahniazz/claude-shorts-skills": {
   "added": "2026-11-27",
   "source": "skills",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "failsafe-security/artex": {
   "added": "2026-11-14",
@@ -4177,7 +4332,7 @@
  "farion1231/cc-switch": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "fastapi/fastapi": {
   "added": "2026-11-26",
@@ -4187,17 +4342,17 @@
  "fatihaydost/brand-identity-skill": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "felixpy/tailfin": {
   "added": "2026-12-17",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "fengyiqicoder/awesome-fable-5.2": {
   "added": "2026-11-14",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "ferloom/Wireless-Device-Battery-Monitor": {
   "added": "2026-11-28",
@@ -4222,7 +4377,7 @@
  "firecrawl/firecrawl": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "firecrawl/yoji": {
   "added": "2026-12-03",
@@ -4237,7 +4392,7 @@
  "flectar/mail": {
   "added": "2026-12-11",
   "source": "clickhouse",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "florianjsun/google-one-multiline": {
   "added": "2026-12-06",
@@ -4247,12 +4402,12 @@
  "flowith-ai/awesome-gpt-6.3-astra": {
   "added": "2026-12-14",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "flutter/flutter": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "forcedotcom/sf-skills": {
   "added": "2026-12-14",
@@ -4267,12 +4422,12 @@
  "forguse/ref-to-pptx-skill": {
   "added": "2026-11-29",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "foryourhealth111-pixel/Vibe-Skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "free-dam-man/cloud-exit-node-deploy": {
   "added": "2026-11-20",
@@ -4282,7 +4437,7 @@
  "freeCodeCamp/freeCodeCamp": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "freedns-my/freedns": {
   "added": "2026-12-13",
@@ -4292,12 +4447,17 @@
  "fundotinc/joyride": {
   "added": "2026-12-19",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
+ },
+ "future-agi/future-agi": {
+  "added": "2026-12-20",
+  "source": "clickhouse",
+  "seen": "2026-12-20"
  },
  "future-agi/omega": {
   "added": "2026-12-16",
   "source": "library",
-  "seen": "2026-12-17"
+  "seen": "2026-12-20"
  },
  "fzakaria/tabc": {
   "added": "2026-11-29",
@@ -4317,12 +4477,12 @@
  "gabrielgreco1/skills": {
   "added": "2026-12-06",
   "source": "skills",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "gamedev-skills/awesome-gamedev-agent-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "garinasset/leak-check": {
   "added": "2026-11-30",
@@ -4332,17 +4492,17 @@
  "garrytan/gstack": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "gary23w/f-ck_data_brokers": {
   "added": "2026-11-27",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "gcpdev/llm-council-skill": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "gee-fox/geefox": {
   "added": "2026-12-07",
@@ -4352,12 +4512,12 @@
  "geekjourneyx/md2wechat-skill": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "gelenmedya/rustyfiles": {
   "added": "2026-12-03",
   "source": "clickhouse",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "genspark-ai/genoffice": {
   "added": "2026-12-13",
@@ -4367,17 +4527,17 @@
  "geohot0199/JEPA": {
   "added": "2026-12-16",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "gepa-ai/gepa": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "getify/You-Dont-Know-JS": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "getpaseo/paseo": {
   "added": "2026-11-29",
@@ -4387,22 +4547,22 @@
  "ggml-org/llama.cpp": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "github/awesome-copilot": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "github/gitignore": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "github/spec-kit": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "githubnext/projections": {
   "added": "2026-12-14",
@@ -4412,12 +4572,12 @@
  "giuseppe-trisciuoglio/developer-kit": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "glitternetwork/pinme": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "glycanprenac1987/dota-2-lanecall-overlay": {
   "added": "2026-12-10",
@@ -4449,10 +4609,15 @@
   "source": "seed",
   "seen": "2026-11-26"
  },
+ "gokayfem/shader-skills": {
+  "added": "2026-12-20",
+  "source": "clickhouse",
+  "seen": "2026-12-20"
+ },
  "golang/go": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "google-deepmind/formal-papers": {
   "added": "2026-12-06",
@@ -4467,12 +4632,12 @@
  "google-deepmind/science-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "google-gemini/demolab": {
   "added": "2026-11-28",
   "source": "clickhouse",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "google-gemini/gemini-api-cli": {
   "added": "2026-11-26",
@@ -4482,27 +4647,27 @@
  "google-gemini/gemini-cli": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "google-gemini/gemini-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "google-labs-code/stitch-skills": {
   "added": "2026-11-23",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "google-research/google-research": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "google-research/harness2": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "google-research/paper-orchestra": {
   "added": "2026-11-26",
@@ -4522,27 +4687,27 @@
  "google/elephant-goldfish-model": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "google/skills": {
   "added": "2026-11-13",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "googleworkspace/cli": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "gosom/google-maps-scraper": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "gosuda/The-Dalcom-Skills": {
   "added": "2026-12-13",
   "source": "skills",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "grapedjuice/ytm-rs": {
   "added": "2026-11-30",
@@ -4552,7 +4717,7 @@
  "greensock/gsap-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "guanmo-ai/ui-moments": {
   "added": "2026-12-03",
@@ -4567,7 +4732,7 @@
  "gulucaptain/Best-Paper-Writing-Skill": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "h4ckf0r0day/obscura": {
   "added": "2026-11-29",
@@ -4577,17 +4742,17 @@
  "hacksider/Deep-Live-Cam": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "haddock-development/claude-reflect-system": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "harry0703/MoneyPrinterTurbo": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "haskaomni/koma-rig": {
   "added": "2026-12-10",
@@ -4597,12 +4762,12 @@
  "havenicec/google-qr-sms-helper": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "haydenschmitty/floorplan": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "haziqahmedqasmi/PeakCut": {
   "added": "2026-11-16",
@@ -4612,7 +4777,7 @@
  "headroomlabs-ai/headroom": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "heep-ai/restaurant-ai-skills": {
   "added": "2026-11-26",
@@ -4622,7 +4787,7 @@
  "heilcheng/awesome-agent-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "hejingzhouai/geminidock": {
   "added": "2026-12-13",
@@ -4632,12 +4797,12 @@
  "herdrdev/herdr": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "hesreallyhim/awesome-claude-code": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "hexiaofeier/hehe-industry-research-skill-pack": {
   "added": "2026-11-26",
@@ -4647,17 +4812,17 @@
  "heydamir/unslop": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "heygen-com/hyperframes": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "hhikr/endfield-ui-skill": {
   "added": "2026-12-19",
   "source": "skills",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "higurashi-ai/Haru": {
   "added": "2026-11-14",
@@ -4682,12 +4847,12 @@
  "hindsightai/hindsight": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "hiyouga/LlamaFactory": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "hku-mars/DALIO": {
   "added": "2026-12-06",
@@ -4707,7 +4872,7 @@
  "horizon-rust/horizon": {
   "added": "2026-12-10",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "hovocope135-tech/DSH-projects": {
   "added": "2026-11-24",
@@ -4717,12 +4882,12 @@
  "hpcaitech/ColossalAI": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "htdt/godogen": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "htmlstreamofficial/preline": {
   "added": "2026-11-26",
@@ -4737,7 +4902,7 @@
  "huami1314/GestaltX": {
   "added": "2026-11-19",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "huami1314/WCLab": {
   "added": "2026-12-08",
@@ -4757,7 +4922,7 @@
  "huaxialucaicaizi/ai-startup-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "huggingface/pybot": {
   "added": "2026-11-17",
@@ -4767,22 +4932,22 @@
  "huggingface/skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "huggingface/transformers": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "hugohe3/ppt-master": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "huizhi-ai/AI-IAM": {
   "added": "2026-12-18",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "huladabang/luci-theme-maofan": {
   "added": "2026-12-06",
@@ -4792,7 +4957,7 @@
  "humanlayer/skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "hypit-ai/hypit": {
   "added": "2026-12-13",
@@ -4802,7 +4967,7 @@
  "hypnguyen1209/offensive-claude": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "i-han9/PureTune": {
   "added": "2026-12-14",
@@ -4822,27 +4987,27 @@
  "iart-ai/motion-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "ibelick/skills": {
   "added": "2026-12-06",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "ibelick/ui-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "icodehq/icode-dive": {
   "added": "2026-12-16",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "ifixai-ai/iFixAi": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "igawa6/peanuts-native": {
   "added": "2026-11-19",
@@ -4857,7 +5022,7 @@
  "ikaijua/Awesome-AITools": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "iliaoke/AntiGravity-Unlocked": {
   "added": "2026-12-16",
@@ -4867,7 +5032,7 @@
  "ilyautov/humanizer-ru": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "imbbbbb/bb-cast": {
   "added": "2026-12-06",
@@ -4887,7 +5052,7 @@
  "infiniflow/ragflow": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "inspatio/InSpatio-R2S2R": {
   "added": "2026-12-18",
@@ -4897,12 +5062,12 @@
  "internet-court/internet-court-skill": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "iptv-org/iptv": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "isaac-btw/AmericasLauncher": {
   "added": "2026-11-29",
@@ -4927,7 +5092,7 @@
  "jabrena/plinth": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "jacke-pp/open-yoki": {
   "added": "2026-12-19",
@@ -4937,7 +5102,7 @@
  "jackfrued/Python-100-Days": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "jackwener/OpenCLI": {
   "added": "2026-12-11",
@@ -4947,22 +5112,22 @@
  "jakubkrehel/skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "jamiepine/voicebox": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "janestreet/agent_skills": {
   "added": "2026-11-12",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "jangviktor-web/nihaixia": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "jaredfreellm/FREELLM_INSTALL": {
   "added": "2026-11-29",
@@ -4977,27 +5142,27 @@
  "jasersandi/AI-Girlfriend-Photo-Video-Generator": {
   "added": "2026-12-18",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "jasonbitsmith/muse-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "jd-opensource/AnyDive": {
   "added": "2026-12-19",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "jeecgboot/JeecgBoot": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "jesdga95/basalt": {
   "added": "2026-12-08",
   "source": "clickhouse",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "jev-chat/jev-chat-jarvis": {
   "added": "2026-11-06",
@@ -5017,7 +5182,7 @@
  "jiweiyeah/Skills-Manager": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "jiwoochris/artex-global": {
   "added": "2026-12-04",
@@ -5032,17 +5197,17 @@
  "jlevy/the-art-of-command-line": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "jnMetaCode/superpowers-zh": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "joe-shenouda/awesome-cyber-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "johnlindquist/pi-emphasis": {
   "added": "2026-11-21",
@@ -5052,12 +5217,12 @@
  "jonathanmuller/NoModem": {
   "added": "2026-12-19",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "joranemla/hotd0g-files": {
   "added": "2026-12-16",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "joshpuckett/allo": {
   "added": "2026-11-17",
@@ -5077,17 +5242,17 @@
  "jub0t/Concat": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "julianpatrick73/Anime-AI-Image-Video-Generator": {
   "added": "2026-12-19",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "juliobsz/skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "jundot/omlx": {
   "added": "2026-12-08",
@@ -5097,12 +5262,12 @@
  "juspay/hyperswitch": {
   "added": "2026-12-16",
   "source": "clickhouse",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "justxor/claude-code-pro-course": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "juzinailao/XMGO": {
   "added": "2026-12-10",
@@ -5112,7 +5277,7 @@
  "jwasham/coding-interview-university": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "ka1qux/clancy-larp": {
   "added": "2026-12-13",
@@ -5122,17 +5287,17 @@
  "kaankiziltug/logo-design-skill": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "kajisho5/ffmpeg-skill": {
   "added": "2026-11-17",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "karanb192/awesome-claude-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "karpathy/autoresearch": {
   "added": "2026-12-07",
@@ -5142,7 +5307,12 @@
  "kazukinagata/shinkoku": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
+ },
+ "kenneth-bhatt/audio-imperia-chorus": {
+  "added": "2026-12-20",
+  "source": "library",
+  "seen": "2026-12-20"
  },
  "kerpopule/hermes-jev-skills": {
   "added": "2026-11-26",
@@ -5152,27 +5322,32 @@
  "keskinonur/claude-code-ios-dev-guide": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "kesnsandi/Uncensored-AI-Image-Video-Generator": {
   "added": "2026-12-18",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "kevintngo/cinderwatch": {
   "added": "2026-11-29",
   "source": "library",
   "seen": "2026-11-29"
  },
+ "khanhduytran0/3uFPSync": {
+  "added": "2026-12-20",
+  "source": "library",
+  "seen": "2026-12-20"
+ },
  "kharmanskyi/open-steps": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "khoj-ai/khoj": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "kido-sh/kido": {
   "added": "2026-11-29",
@@ -5182,7 +5357,7 @@
  "kingcharleslzy-ai/dsh-purge": {
   "added": "2026-11-10",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "kitze/skillbox": {
   "added": "2026-11-27",
@@ -5197,12 +5372,12 @@
  "koala73/worldmonitor": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "kociden/sakurai-skill": {
   "added": "2026-11-14",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "kolbicz/WQFiles": {
   "added": "2026-11-13",
@@ -5212,12 +5387,12 @@
  "komi-store/komi-store": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "krahets/hello-algo": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "krezio/roomy": {
   "added": "2026-11-18",
@@ -5227,32 +5402,32 @@
  "krillinai/OpenCreator": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "krisgfx9/Wireless-Device-Battery-Monitor": {
   "added": "2026-12-11",
   "source": "clickhouse",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "ksenia1993/beatsource-dj": {
   "added": "2026-12-19",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "kubernetes/kubernetes": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "kubesphere/kubesphere": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "kukuvm/kuku-remote": {
   "added": "2026-12-19",
   "source": "clickhouse",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "kunchenguid/reav": {
   "added": "2026-12-17",
@@ -5267,7 +5442,7 @@
  "kyy-logs/code-review-gate-skill": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "l0K1ngg/how-to-train-your-gpt-zh": {
   "added": "2026-12-05",
@@ -5277,42 +5452,42 @@
  "l0ng-ai/openidea": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "labuladong/fucking-algorithm": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "langbot-app/LangBot": {
   "added": "2026-12-10",
   "source": "clickhouse",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "langchain-ai/langchain": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "langchain-ai/langgraph": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "langflow-ai/langflow": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "langgenius/dify": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "laolaoshiren/claude-code-skills-zh": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "laoma528/awesome-zhuiju-free": {
   "added": "2026-11-30",
@@ -5322,7 +5497,7 @@
  "larashero3-dotcom/lieflat-charts": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "larashero3-dotcom/lieflat-less-ai-tone": {
   "added": "2026-11-06",
@@ -5347,7 +5522,7 @@
  "latent-spaces/brag": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "lbjlaq/Antigravity-Manager": {
   "added": "2026-12-08",
@@ -5362,12 +5537,12 @@
  "lemomo-ai/lemo-opuscar": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "lencx/ChatGPT": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "leostera/git-twig": {
   "added": "2026-11-21",
@@ -5377,7 +5552,7 @@
  "levnikolaevich/claude-code-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "lexifina/lean-us-law": {
   "added": "2026-12-09",
@@ -5392,17 +5567,17 @@
  "libracoder/kiri": {
   "added": "2026-11-16",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "libukai/awesome-agent-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "lijigang/ljg-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "limin112/paperX": {
   "added": "2026-12-08",
@@ -5413,11 +5588,6 @@
   "added": "2026-11-27",
   "source": "library",
   "seen": "2026-11-30"
- },
- "linknimiball1974/ai-texture-forge": {
-  "added": "2026-11-14",
-  "source": "seed",
-  "seen": "2026-11-26"
  },
  "lishuangqiang/mixbar": {
   "added": "2026-11-21",
@@ -5437,7 +5607,7 @@
  "liustack/modlens": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "liuxiaogang-com/desktop-icon-billiards": {
   "added": "2026-11-14",
@@ -5457,7 +5627,7 @@
  "ljagiello/ctf-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "lmdk321321/AI-API-Gateway-Rankings": {
   "added": "2026-12-13",
@@ -5477,7 +5647,7 @@
  "localsend/localsend": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "locraftapp/locavatar": {
   "added": "2026-12-16",
@@ -5487,7 +5657,7 @@
  "lostfnm/hotd0g": {
   "added": "2026-12-13",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "lovisdotio/cloud-lab": {
   "added": "2026-12-13",
@@ -5542,12 +5712,12 @@
  "ly05010419/MacNativeGames": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "lymvista/DeskDive": {
   "added": "2026-12-17",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "maam00/fujikit": {
   "added": "2026-12-06",
@@ -5572,17 +5742,22 @@
  "magnitudedev/magnitude": {
   "added": "2026-11-27",
   "source": "clickhouse",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "majiayu000/spellbook": {
   "added": "2026-11-26",
   "source": "seed",
   "seen": "2026-12-12"
  },
+ "majidmanzarpour/blender-game-skills": {
+  "added": "2026-12-20",
+  "source": "skills",
+  "seen": "2026-12-20"
+ },
  "majidmanzarpour/threejs-game-skills": {
   "added": "2026-12-12",
   "source": "skills",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "makepad/relax": {
   "added": "2026-11-14",
@@ -5607,7 +5782,7 @@
  "margbug01/MyDouyin": {
   "added": "2026-12-06",
   "source": "clickhouse",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "margelo/nitro-ui": {
   "added": "2026-12-05",
@@ -5617,12 +5792,12 @@
  "marketingjuliancongdanh79-pixel/skill-generator": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "markmini1234/ARTEX-Ultra": {
   "added": "2026-12-17",
   "source": "clickhouse",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "marselnenaj/tachyon": {
   "added": "2026-12-10",
@@ -5637,12 +5812,12 @@
  "masonmosen/muse-video-prompt-skill": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "massgravel/Microsoft-Activation-Scripts": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "mate-wayland/mate-wayland-desktop": {
   "added": "2026-11-19",
@@ -5677,32 +5852,32 @@
  "mattpocock/skills": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "mattypark/Motion-graphics-skill": {
   "added": "2026-12-17",
   "source": "skills",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "mcncarl/yichen-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "mdiri-ai/SoduWork": {
   "added": "2026-11-23",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "me2resh/apexyard": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "meilisearch/meilisearch": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "melonjs/melonJS": {
   "added": "2026-11-26",
@@ -5712,7 +5887,7 @@
  "mem0ai/mem0": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "memoryswordsmanlaud/fieldkit-awesome-osint-list": {
   "added": "2026-11-18",
@@ -5737,62 +5912,62 @@
  "mex-memory/mex": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "michael-denyer/pstack-claude": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "michaelheina/threejs-cinematic-skill-for-agents": {
   "added": "2026-12-10",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "microsoft/AI-For-Beginners": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "microsoft/FreeHand": {
   "added": "2026-12-05",
   "source": "clickhouse",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "microsoft/PowerToys": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "microsoft/SkillOpt": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "microsoft/TokenEconomizer": {
   "added": "2026-11-16",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "microsoft/generative-ai-for-beginners": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "microsoft/markitdown": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "microsoft/power-platform-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "microsoft/vscode": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "midudev/midulive": {
   "added": "2026-12-13",
@@ -5802,17 +5977,17 @@
  "mikehasa/golive-skill": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "mikubaka88/CCFA-Skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "mikutyan4/P-Accept": {
   "added": "2026-12-13",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "milind-soni/OpenMausBot": {
   "added": "2026-11-06",
@@ -5822,7 +5997,7 @@
  "mindsdb/mindshub": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "mingzi206-gh/GemBridge": {
   "added": "2026-12-10",
@@ -5837,12 +6012,17 @@
  "miqdadbadjuber/anti-slop": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "mirzaaghazadeh/iphone-duo-skills": {
   "added": "2026-11-26",
   "source": "seed",
   "seen": "2026-12-07"
+ },
+ "mishrarashid2000/sgo-mistika-boutique": {
+  "added": "2026-12-20",
+  "source": "library",
+  "seen": "2026-12-20"
  },
  "mit-han-lab/pear": {
   "added": "2026-11-16",
@@ -5867,12 +6047,12 @@
  "mksglu/context-mode": {
   "added": "2026-12-10",
   "source": "clickhouse",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "mliu98/awesome-human-distillation": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "mmdoctor/google-pro-helper": {
   "added": "2026-12-08",
@@ -5892,7 +6072,7 @@
  "modu-ai/moai-adk": {
   "added": "2026-12-12",
   "source": "skills",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "mofan6/Moect": {
   "added": "2026-12-14",
@@ -5907,12 +6087,12 @@
  "morganlinton/BeautifulRust": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "morluto/rea": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "motease/tibridge-ce": {
   "added": "2026-12-09",
@@ -5927,7 +6107,7 @@
  "mrnote-ai/MRNote": {
   "added": "2026-12-07",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "mromidev/claude-animated-shorts": {
   "added": "2026-11-30",
@@ -5937,27 +6117,27 @@
  "mromidev/claude-blender-skills": {
   "added": "2026-12-05",
   "source": "skills",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "msitarzewski/agency-agents": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "mudler/LocalAI": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "mukul975/Anthropic-Cybersecurity-Skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "multica-ai/andrej-karpathy-skills": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "multica-ai/multica": {
   "added": "2026-11-26",
@@ -5972,7 +6152,7 @@
  "muratcankoylan/Agent-Skills-for-Context-Engineering": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "museaigen/awesome-muse-prompts": {
   "added": "2026-12-16",
@@ -5982,32 +6162,32 @@
  "mutonby/openshorts": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "mvanhorn/last30days-skill": {
   "added": "2026-11-20",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "mvschwarz/openrig": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "mxhm11cr/WSM": {
   "added": "2026-12-03",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "mxyhi/ok-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "mylc2010/sci-translation-skill": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "myominnoo/pelican-down": {
   "added": "2026-12-08",
@@ -6027,27 +6207,27 @@
  "n8n-io/n8n": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "n8n-io/nod": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-18"
+  "seen": "2026-12-20"
  },
  "nWave-ai/nWave": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "naklecha/caramel-2": {
   "added": "2026-12-17",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "nanocoai/nanoclaw": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "nateherkai/scroll-craft": {
   "added": "2026-12-14",
@@ -6072,42 +6252,42 @@
  "netdata/netdata": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "nexscope-ai/eCommerce-Skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "nextlevelbuilder/ui-ux-pro-max-skill": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "nexu-io/open-design": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "nexu-io/opengame": {
   "added": "2026-11-27",
   "source": "clickhouse",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "nexu-io/openmotion": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "nexu-io/opentv": {
   "added": "2026-12-17",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "nidhinjs/prompt-master": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "nihui/h3-ncnn-vulkan": {
   "added": "2026-12-06",
@@ -6117,7 +6297,7 @@
  "nilbuild/developer-roadmap": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "nilbuild/stick-scene": {
   "added": "2026-11-19",
@@ -6132,7 +6312,7 @@
  "ningzimu/codex-ppt-skill": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "niyouqianma/workbuddy2api-hub": {
   "added": "2026-11-21",
@@ -6162,7 +6342,7 @@
  "nowork-studio/notfair-plugin": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "nullmoth/daisy": {
   "added": "2026-11-30",
@@ -6172,12 +6352,12 @@
  "nuwa-skills/awesome-nuwa": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "nvdriver/nvdriver": {
   "added": "2026-12-03",
   "source": "clickhouse",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "nvdriver/nvdriver-windows": {
   "added": "2026-12-07",
@@ -6192,12 +6372,12 @@
  "obra/superpowers": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "obsidianmd/obsidian-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "oceanpacificpeace/lichii-shader-sync": {
   "added": "2026-11-14",
@@ -6212,7 +6392,7 @@
  "ohmyzsh/ohmyzsh": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "oil-oil/beautify-github-readme": {
   "added": "2026-11-26",
@@ -6222,27 +6402,27 @@
  "oil-oil/oil-motion": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "oil-oil/oil-ui": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "oliver-kriska/claude-elixir-phoenix": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "ollama/ollama": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "ombulabs/claude-code_rails-upgrade-skill": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "omonkeyz/xbox-emulator": {
   "added": "2026-11-22",
@@ -6267,7 +6447,7 @@
  "op7418/guizang-game-skill": {
   "added": "2026-11-14",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "op7418/guizang-product-video-skill": {
   "added": "2026-11-26",
@@ -6302,17 +6482,17 @@
  "open-webui/open-webui": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "openai/codex": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "openai/math": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "openai/mcpfs": {
   "added": "2026-12-05",
@@ -6322,27 +6502,27 @@
  "openai/plugins": {
   "added": "2026-12-16",
   "source": "trending",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "openai/skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "openbot-hub/openbot": {
   "added": "2026-11-07",
   "source": "seed",
-  "seen": "2026-12-16"
+  "seen": "2026-12-20"
  },
  "openbq-org/OpenBB": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "openclaw/openclaw": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "opencoredev/islandcn": {
   "added": "2026-11-14",
@@ -6357,7 +6537,7 @@
  "openfilm/openfilm": {
   "added": "2026-12-16",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "opensetlabs/openset-llm": {
   "added": "2026-11-27",
@@ -6377,7 +6557,7 @@
  "os6/nocamera": {
   "added": "2026-12-17",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "os6/nospeaker": {
   "added": "2026-11-23",
@@ -6387,7 +6567,7 @@
  "ossu/computer-science": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "ouncebrew/kaihen": {
   "added": "2026-11-19",
@@ -6397,7 +6577,7 @@
  "owoevan-dev/music-skill": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "panxxpan/Tela-H3-Studio": {
   "added": "2026-12-09",
@@ -6417,32 +6597,32 @@
  "paperclipai/paperclip": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "paperless-ngx/paperless-ngx": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "parcadei/Continuous-Claude-v3": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "pascalorg/editor": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "patch-gg/pixelfx": {
   "added": "2026-11-09",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "patchy631/ai-engineering-hub": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "paulirish/chrome-capture": {
   "added": "2026-11-14",
@@ -6452,7 +6632,7 @@
  "pbakaus/impeccable": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "peach-mitao/peach": {
   "added": "2026-11-06",
@@ -6462,12 +6642,12 @@
  "pedrohcgs/claude-code-my-workflow": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "pengchujin/aerial-tv": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "perixtar/Tech-OA-Interview-Questions": {
   "added": "2026-12-03",
@@ -6477,7 +6657,7 @@
  "petergpt/cpp-3d-styles": {
   "added": "2026-12-12",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "petersonantonio476/magix-vegas-dvd-architect": {
   "added": "2026-12-19",
@@ -6497,12 +6677,12 @@
  "photoprism/photoprism": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "phuryn/pm-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "pibotspace/PiBot": {
   "added": "2026-11-23",
@@ -6522,12 +6702,12 @@
  "pingcap/tidb": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "pingdotgg/t3code": {
   "added": "2026-11-13",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "pithings/unkernel": {
   "added": "2026-11-19",
@@ -6542,7 +6722,7 @@
  "plugin87/ux-ui-agent-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "pookjw/HermesEnabler": {
   "added": "2026-11-26",
@@ -6562,17 +6742,12 @@
  "practical-tutorials/project-based-learning": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "preswithddragom1987/league-of-legends-queuehawk-tracker": {
   "added": "2026-12-10",
   "source": "library",
   "seen": "2026-12-16"
- },
- "pridesupplieradjust/Lossless-Scaling-2026": {
-  "added": "2026-12-19",
-  "source": "library",
-  "seen": "2026-12-19"
  },
  "priyankavergadia/fde-cookbook": {
   "added": "2026-12-16",
@@ -6592,12 +6767,17 @@
  "public-apis/public-apis": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "punkpeye/awesome-mcp-servers": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
+ },
+ "qford1991/reason-studios-friktion": {
+  "added": "2026-12-20",
+  "source": "library",
+  "seen": "2026-12-20"
  },
  "qianyiai/KuroCat": {
   "added": "2026-11-27",
@@ -6607,7 +6787,7 @@
  "qianyushen/fonter-skill": {
   "added": "2026-12-03",
   "source": "skills",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "qqxpee/antigravity2-cn": {
   "added": "2026-11-26",
@@ -6627,12 +6807,12 @@
  "qybaihe/bla": {
   "added": "2026-11-25",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "rasbt/LLMs-from-scratch": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "raygullcrease/axiom-launch-replay": {
   "added": "2026-11-14",
@@ -6642,22 +6822,22 @@
  "rddmwmddr/android-ad-cleaner": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "react/react": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "react/react-native": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "reactive-resume/reactive-resume": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "realcodebear/saltline-fable-5.2": {
   "added": "2026-11-14",
@@ -6667,22 +6847,22 @@
  "realidkroo/Mochy-Music": {
   "added": "2026-12-07",
   "source": "clickhouse",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "rebelytics/one-skill-to-rule-them-all": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "refly-ai/refly": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "rehan-remade/universal-modder": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "remotion-dev/remotion": {
   "added": "2026-11-26",
@@ -6692,7 +6872,7 @@
  "remotion-dev/skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "renzyxreal/WacOS": {
   "added": "2026-12-09",
@@ -6717,7 +6897,7 @@
  "ripienaar/free-for-dev": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "rivet-dev/open-orange": {
   "added": "2026-11-14",
@@ -6742,17 +6922,17 @@
  "rohitg00/ai-engineering-from-scratch": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "rohitg00/pro-workflow": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "rokartur/rscode": {
   "added": "2026-12-16",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "rolazd/xiaoai-doubao": {
   "added": "2026-11-20",
@@ -6762,17 +6942,22 @@
  "romainsimon/paperasse": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "rossark0/rossark-motion-skill": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "rtadewald/skills": {
   "added": "2026-11-26",
   "source": "seed",
   "seen": "2026-11-26"
+ },
+ "runkids/skillshare": {
+  "added": "2026-12-20",
+  "source": "skills",
+  "seen": "2026-12-20"
  },
  "rust-lang/rust": {
   "added": "2026-11-06",
@@ -6782,17 +6967,17 @@
  "rustdesk/rustdesk": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "rustyardorg/rustyard": {
   "added": "2026-12-19",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "ruvnet/RuView": {
   "added": "2026-12-05",
   "source": "clickhouse",
-  "seen": "2026-12-06"
+  "seen": "2026-12-20"
  },
  "ruvnet/ruflo": {
   "added": "2026-12-16",
@@ -6812,7 +6997,7 @@
  "saadkamal/opensky": {
   "added": "2026-12-16",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "sahib453/WinMac": {
   "added": "2026-12-14",
@@ -6827,32 +7012,42 @@
  "sakuraoxo-clio/weiyu-vibevideo-skills": {
   "added": "2026-12-07",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "samber/cc-skills-golang": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "samcorcos/legatum": {
   "added": "2026-11-29",
   "source": "library",
   "seen": "2026-11-29"
  },
+ "sameerpowell/ecamm-live-windows": {
+  "added": "2026-12-20",
+  "source": "library",
+  "seen": "2026-12-20"
+ },
  "sansan0/TrendRadar": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "sanyuan0704/sanyuan-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
+ },
+ "sarika-app/audio-imperia-nucleus-lite": {
+  "added": "2026-12-20",
+  "source": "library",
+  "seen": "2026-12-20"
  },
  "sarsonj/rodokmen-skill": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "sarvarbekabdupattoyev/dictator-win": {
   "added": "2026-12-05",
@@ -6882,17 +7077,22 @@
  "scenario-labs/skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "scrolltide/ai-studio-skill": {
   "added": "2026-12-03",
   "source": "skills",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "sdk-snow/spitfire-audio-bbc-symphony-orchestra-pro": {
   "added": "2026-12-19",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
+ },
+ "sdkbranchteam/algoriddim-djay-pro-ai-windows": {
+  "added": "2026-12-20",
+  "source": "library",
+  "seen": "2026-12-20"
  },
  "seeARMS/keystone": {
   "added": "2026-12-05",
@@ -6902,7 +7102,7 @@
  "seedds/nxnative": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "seek0999v2/Polaris": {
   "added": "2026-12-13",
@@ -6912,7 +7112,7 @@
  "sergebulaev/linkedin-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "serhii-londar/open-source-mac-os-apps": {
   "added": "2026-12-16",
@@ -6927,7 +7127,7 @@
  "setube/github-chinese": {
   "added": "2026-12-19",
   "source": "clickhouse",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "setyamickala/fastmint-fcfs-agentic": {
   "added": "2026-11-14",
@@ -6942,7 +7142,7 @@
  "seyedehsanhadi/sloptrim": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "sfewer-r7/CVE-2026-123007": {
   "added": "2026-11-21",
@@ -6962,17 +7162,17 @@
  "shadcn-ui/ui": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "shanraisshan/claude-code-best-practice": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "shanraisshan/claude-code-hooks": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "shellleechsalvage/Vencord": {
   "added": "2026-12-06",
@@ -7002,7 +7202,7 @@
  "shihabal3amri/DiPlay": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "shinyobjectz/raea": {
   "added": "2026-11-26",
@@ -7017,7 +7217,7 @@
  "shiyu-coder/Kronos": {
   "added": "2026-12-19",
   "source": "trending",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "shuo4476-ship-it/muse-active-learning": {
   "added": "2026-12-09",
@@ -7027,7 +7227,7 @@
  "sickn33/agentic-awesome-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "sidharthrajaram/walle": {
   "added": "2026-12-07",
@@ -7052,7 +7252,12 @@
  "sindresorhus/awesome": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
+ },
+ "sirioberati/ai-filmmaking-camera-control-seedance-2-5": {
+  "added": "2026-12-20",
+  "source": "clickhouse",
+  "seen": "2026-12-20"
  },
  "skicarver522/VI-Emotes": {
   "added": "2026-12-18",
@@ -7062,22 +7267,22 @@
  "skills/introduction-to-github": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "skilltraining-project/skill-training": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "skuza-oss/vodka": {
   "added": "2026-12-10",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "slavingia/skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "smoovplay/smoovplay": {
   "added": "2026-11-21",
@@ -7087,12 +7292,12 @@
  "sno-ai/agent-skills": {
   "added": "2026-12-13",
   "source": "skills",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "sno-ai/sno-station": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "sohzm/winedroid": {
   "added": "2026-11-25",
@@ -7103,6 +7308,11 @@
   "added": "2026-11-29",
   "source": "library",
   "seen": "2026-12-05"
+ },
+ "songjerry1994/orchestral-tools-metropolis-ark-2": {
+  "added": "2026-12-20",
+  "source": "library",
+  "seen": "2026-12-20"
  },
  "sostenesfreitas/ocarina-recomp": {
   "added": "2026-11-13",
@@ -7117,12 +7327,12 @@
  "specstoryai/getspecstory": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "spin311/epic-free-games-claim": {
   "added": "2026-12-12",
   "source": "clickhouse",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "sshkeda/minecraft-server-on-orange-cloud": {
   "added": "2026-11-24",
@@ -7132,7 +7342,7 @@
  "stablyai/orca": {
   "added": "2026-11-10",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "starx237/readable-ai-writing": {
   "added": "2026-12-03",
@@ -7147,62 +7357,62 @@
  "stefaniaeth2/uncensored-ai-photo-video-generator": {
   "added": "2026-12-19",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "storytold/artcraft": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "storytold/cadcraft": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "storytold/craft-anything": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "storytold/effectcraft": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "storytold/filmcraft": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "storytold/gridcraft": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "storytold/lightcraft": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "storytold/pdfcraft": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "storytold/photocraft": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "storytold/vectorcraft": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "storytold/wordcraft": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "stubbi/qed": {
   "added": "2026-12-08",
@@ -7237,12 +7447,12 @@
  "sunchaokun/PPT-Design-Skill": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "supabase/supabase": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "superdesigndev/treg": {
   "added": "2026-11-27",
@@ -7262,17 +7472,17 @@
  "syahiidkamil/AI-Agent-Software-Engineer-Atlas": {
   "added": "2026-12-13",
   "source": "skills",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "sybil-solutions/inference-optimisation-skill": {
   "added": "2026-11-17",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "sybil-solutions/skill-distill": {
   "added": "2026-11-22",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "synthient/public-research": {
   "added": "2026-12-07",
@@ -7317,7 +7527,7 @@
  "tangency-labs/solidcraft": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "tangerineturtle1/Faceship": {
   "added": "2026-12-18",
@@ -7337,27 +7547,32 @@
  "tashfeenahmed/freellmapi": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "taxueseek/argo": {
   "added": "2026-12-03",
   "source": "skills",
   "seen": "2026-12-06"
  },
+ "tc3lik/tracktion-biotek-3": {
+  "added": "2026-12-20",
+  "source": "library",
+  "seen": "2026-12-20"
+ },
  "tech-leads-club/agent-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "teee000/Roll-JEPA": {
   "added": "2026-12-17",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "teng-lin/notebooklm-py": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "tensorfish/squid5090": {
   "added": "2026-11-29",
@@ -7367,7 +7582,12 @@
  "tensorflow/tensorflow": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
+ },
+ "the-shop/mitnc": {
+  "added": "2026-12-20",
+  "source": "library",
+  "seen": "2026-12-20"
  },
  "theNetworkChuck/the-burrow": {
   "added": "2026-12-06",
@@ -7377,12 +7597,12 @@
  "thedotmack/claude-mem": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "thesysdev/openui": {
   "added": "2026-12-05",
   "source": "clickhouse",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "thita-ai/take-home-assignments": {
   "added": "2026-12-16",
@@ -7397,12 +7617,12 @@
  "thtbee/nectarlink": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "tiann/iDroid": {
   "added": "2026-12-10",
   "source": "clickhouse",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "tidain/YunX-Desktop": {
   "added": "2026-11-17",
@@ -7412,7 +7632,7 @@
  "tigerless-labs/autoharness": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "timescale/pg-aiguide": {
   "added": "2026-11-26",
@@ -7422,12 +7642,12 @@
  "titanwings/distilly": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "tmstack/awesome-persona-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "toeverything/AFFiNE": {
   "added": "2026-11-26",
@@ -7437,7 +7657,7 @@
  "togg53192-cmd/jailbreaks": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "topapothecarycanal/ai--manus2.0": {
   "added": "2026-11-15",
@@ -7457,7 +7677,7 @@
  "topoteretes/cognee": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "toppatronweave/GitHub-Copilot-app": {
   "added": "2026-11-15",
@@ -7472,7 +7692,7 @@
  "torvalds/linux": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "toyxyz/toyxyz_RGBMocap": {
   "added": "2026-11-26",
@@ -7492,12 +7712,12 @@
  "tradermonty/claude-trading-skills": {
   "added": "2026-11-18",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "trailofbits/skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "traumzip/Ounce2NX": {
   "added": "2026-12-08",
@@ -7507,22 +7727,22 @@
  "travisvn/awesome-claude-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "trekhleb/javascript-algorithms": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "trimstray/test-your-sysadmin-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "trimstray/the-book-of-secret-knowledge": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "tristanbuckmaster/navier-stokes": {
   "added": "2026-11-21",
@@ -7547,32 +7767,37 @@
  "tt-a1i/archify": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "tudoumashu/ai-memory-skillpack": {
   "added": "2026-11-26",
   "source": "seed",
   "seen": "2026-12-06"
  },
+ "tusharhub7/cyberlink-photodirector-365": {
+  "added": "2026-12-20",
+  "source": "library",
+  "seen": "2026-12-20"
+ },
  "tuzhechen2005/opus-video-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "tw93/Kami": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "tw93/Waza": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "twbs/bootstrap": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "tweak-for-me/impulse": {
   "added": "2026-11-24",
@@ -7582,12 +7807,12 @@
  "twobirdsfly/Hentai-Park": {
   "added": "2026-11-30",
   "source": "clickhouse",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "tzachbon/smart-ralph": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "ucwxb/Real2Sim-Anything": {
   "added": "2026-12-17",
@@ -7597,27 +7822,27 @@
  "ultraworkers/claw-code": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "unclebob/ub-mode": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "unclecode/crawl4ai": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "unslothai/unsloth": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "upscayl/upscayl": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "usemoss/moss": {
   "added": "2026-12-10",
@@ -7632,7 +7857,7 @@
  "usestrix/strix": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-18"
+  "seen": "2026-12-20"
  },
  "vaibhav-space/my-ai-coding-workflow": {
   "added": "2026-11-21",
@@ -7642,12 +7867,12 @@
  "valentderah/totk-pc-recomp": {
   "added": "2026-11-10",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "vanwayplus/open_solved_jepa": {
   "added": "2026-12-16",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "vercel-labs/agent-browser": {
   "added": "2026-11-13",
@@ -7662,12 +7887,12 @@
  "vercel-labs/agent-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "vercel-labs/skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "vercel-labs/tui": {
   "added": "2026-12-06",
@@ -7677,22 +7902,22 @@
  "vercel-labs/ui": {
   "added": "2026-11-24",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "vercel/next.js": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "vinta/awesome-python": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "vinvcn/mattpocock-skills-zh-CN": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "violetkomodolimit/ai--manus2.0": {
   "added": "2026-11-15",
@@ -7707,7 +7932,7 @@
  "virgiliojr94/book-to-skill": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "vix0e0e/VIctory-LITE": {
   "added": "2026-12-03",
@@ -7722,12 +7947,12 @@
  "voyager-so/physika": {
   "added": "2026-12-18",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "vuejs/vue": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "vzroslieigry/maxagent": {
   "added": "2026-11-14",
@@ -7742,17 +7967,17 @@
  "walidboulanouar/freefall": {
   "added": "2026-12-16",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "wangzan101/Mika": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "wanshuiyin/Auto-claude-code-research-in-sleep": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "warpdotdev/open-factory-spec": {
   "added": "2026-12-11",
@@ -7772,7 +7997,7 @@
  "web-casa/divemakeup": {
   "added": "2026-12-19",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "weightcashiercupola/Gemini-Config-Checker-": {
   "added": "2026-11-16",
@@ -7792,7 +8017,7 @@
  "wesammustafa/Claude-Code-Quest": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "wesbos/freshbos": {
   "added": "2026-12-18",
@@ -7807,7 +8032,7 @@
  "wheresryan22/anatomy": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "white0dew/XiaohongshuSkills": {
   "added": "2026-11-26",
@@ -7822,12 +8047,12 @@
  "wide-trace/open-higgsfield": {
   "added": "2026-11-23",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "win4r/MuseAI-Skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "wiseaser/qwen4-35b-on-8gb-vram-80toks": {
   "added": "2026-12-09",
@@ -7842,12 +8067,12 @@
  "wondelai/skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "wrong-nebula/sculta": {
   "added": "2026-12-08",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "wrong-nebula/tinyNeDO": {
   "added": "2026-12-09",
@@ -7857,7 +8082,7 @@
  "wshobson/agents": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "wuyoscar/jev-skill": {
   "added": "2026-11-26",
@@ -7872,12 +8097,12 @@
  "x1xhlol/system-prompts-and-models-of-ai-tools": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "xerj-org/xerj": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "xiaoerofficial021-collab/FlowHMR-Windows": {
   "added": "2026-11-14",
@@ -7887,7 +8112,7 @@
  "xiaoyang111222/cn-math-taxonomy": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "xikhar/papercraft": {
   "added": "2026-11-24",
@@ -7907,7 +8132,7 @@
  "xingkongliang/skills-manager": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "xintu1314/screenbench": {
   "added": "2026-12-06",
@@ -7922,22 +8147,22 @@
  "xixu-me/xget": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "xsser/agx": {
   "added": "2026-12-14",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "xtool-org/xtool": {
   "added": "2026-12-12",
   "source": "clickhouse",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "xuliang2024/lowb": {
   "added": "2026-12-18",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "xuliang2024/video-watermark-remover": {
   "added": "2026-11-29",
@@ -7952,7 +8177,7 @@
  "xzx34/PaperDraw": {
   "added": "2026-12-18",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "yang0/handraw-style": {
   "added": "2026-11-06",
@@ -7962,12 +8187,12 @@
  "yangbin1322/hongguo-player": {
   "added": "2026-12-18",
   "source": "clickhouse",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "yangshun/tech-interview-handbook": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "ybblab/Jiumi": {
   "added": "2026-11-19",
@@ -7992,7 +8217,7 @@
  "yetone/magpie": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "yetone/rewind-for-x": {
   "added": "2026-11-14",
@@ -8007,12 +8232,12 @@
  "yihui-dev/awesome-opus5-5-videos": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "yikart/AiToEarn": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "yjh051108/dsh-routing-suite": {
   "added": "2026-11-06",
@@ -8037,22 +8262,22 @@
  "yt-dlp/yt-dlp": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "ytdl-org/youtube-dl": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "ythx-101/live-panel-skill": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "yucezerey/turkish-anti-ai-skill": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "yuiyuiui/Natural-Language-Proof-Generalized-Riemann-Hypothesis": {
   "added": "2026-11-29",
@@ -8062,17 +8287,17 @@
  "yushu-ing/MacOverseas": {
   "added": "2026-12-18",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "yusufkaraaslan/Skill_Seekers": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "yzddmr6/onepluspad-2pro-macos": {
   "added": "2026-12-06",
   "source": "library",
-  "seen": "2026-12-06"
+  "seen": "2026-12-20"
  },
  "z1k1z/school-widget": {
   "added": "2026-12-14",
@@ -8082,7 +8307,7 @@
  "zLanqing/codex-claude-academic-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "zahT3/china": {
   "added": "2026-12-09",
@@ -8102,17 +8327,17 @@
  "zarockfat/zgg-find-ecommerce-skills": {
   "added": "2026-12-19",
   "source": "skills",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "zebbern/claude-code-guide": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "zed-industries/gpui": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "zed-industries/zed": {
   "added": "2026-11-13",
@@ -8127,22 +8352,22 @@
  "zenbu-labs/terminal-browser": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "zenstory-ai/drama-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "zenstory-ai/novel-to-game": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "zenstory-ai/oh-story-claudecode": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "zephyr4123/snug": {
   "added": "2026-11-18",
@@ -8152,17 +8377,22 @@
  "zhanghao123vip/ai-manju-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "zhayujie/CowAgent": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
+ },
+ "zhbozkurt/toon-boom-harmony-24-advanced": {
+  "added": "2026-12-20",
+  "source": "library",
+  "seen": "2026-12-20"
  },
  "zhenbai123/GPT-code-video-skills": {
   "added": "2026-12-13",
   "source": "library",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "zheznanohana/nekodrop": {
   "added": "2026-12-06",
@@ -8177,7 +8407,7 @@
  "zhishile/codex-auth-helper": {
   "added": "2026-12-07",
   "source": "clickhouse",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "zhojyu/nedo": {
   "added": "2026-12-10",
@@ -8187,7 +8417,7 @@
  "zhouxiaoka/autoclip": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-13"
+  "seen": "2026-12-20"
  },
  "zhu1090093659/dsh-web": {
   "added": "2026-11-06",
@@ -8197,12 +8427,12 @@
  "zhuxian518/mcd-1024-skill": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "zhuyansen/awesome-claude-video-skills": {
   "added": "2026-11-26",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "zhuyansen/new-term-radar": {
   "added": "2026-11-26",
@@ -8212,7 +8442,7 @@
  "zortos293/Lichii": {
   "added": "2026-11-09",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  },
  "zortos293/XSEmu": {
   "added": "2026-11-27",
@@ -8222,6 +8452,6 @@
  "zylon-ai/private-gpt": {
   "added": "2026-11-06",
   "source": "seed",
-  "seen": "2026-12-19"
+  "seen": "2026-12-20"
  }
 }
